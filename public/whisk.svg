@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#596336">
+  <g transform="rotate(41 32 32)">
+    <g fill="none" stroke="#596336" stroke-width="2.8">
+      <path d="M32 39C26 32 18 21 18 10a14 14 0 0 1 28 0c0 11-8 22-14 29Z"/>
+      <path d="M32 39C23 13 25-4 32-4s9 17 0 43Z"/>
+    </g>
+    <rect x="26" y="35" width="12" height="4" rx="1.5"/>
+    <path fill-rule="evenodd" d="M28 40h8l1 25a5 5 0 0 1-10 0Zm4 23a2 2 0 1 0 0 4 2 2 0 1 0 0-4"/>
+  </g>
+</svg>

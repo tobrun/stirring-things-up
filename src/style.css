@@ -461,9 +461,6 @@ li::marker {
   nav {
     gap: 10px;
   }
-  .brand img {
-    display: none;
-  }
   .row a svg {
     display: none;
   }
