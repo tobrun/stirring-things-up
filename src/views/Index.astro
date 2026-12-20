@@ -1,0 +1,32 @@
+---
+import { localize } from "../i18n";
+const { base, categories, t } = localize(Astro.url.pathname);
+import Layout from "../Layout.astro";
+import Grid from "../Grid.astro";
+---
+
+<Layout title={t.recipes}>
+  <h1>{t.recipes}</h1>
+  <div class="filters">
+    <a href={base + "/recipes/"}>{t.all}</a>
+    {categories.map(([kind, label]) => (
+      <a data-filter={kind} href={"?category=" + kind}>
+        {label}
+      </a>
+    ))}
+  </div>
+  <Grid />
+</Layout>
+<script>
+  const category = new URLSearchParams(location.search).get("category");
+  const links = Array.from(document.querySelectorAll(".filters a"));
+  const selected =
+    links.find((a) => a.getAttribute("data-filter") === category) || links[0];
+  selected.setAttribute("aria-current", "page");
+  document
+    .querySelectorAll<HTMLElement>("[data-kind]")
+    .forEach(
+      (card) =>
+        (card.hidden = selected !== links[0] && card.dataset.kind !== category),
+    );
+</script>

@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "language": "Sprache",
+    "recipes": "Rezepte",
+    "all": "Alle",
+    "allRecipes": "Alle Rezepte",
+    "about": "Über mich",
+    "saved": "Gespeichert",
+    "search": "Rezepte suchen",
+    "savedRecipes": "Gespeicherte Rezepte",
+    "close": "Schließen",
+    "placeholder": "Gericht oder Zutat suchen…",
+    "empty": "Tippe auf das Lesezeichen eines Rezepts, um es hier zu speichern.",
+    "none": "Keine Rezepte gefunden. Probiere eine andere Zutat.",
+    "latest": "Neue Rezepte",
+    "viewAll": "Alle ansehen",
+    "featured": "Rezept im Fokus",
+    "view": "Zum Rezept",
+    "start": "Loslegen",
+    "save": "Rezept speichern",
+    "print": "Rezept drucken",
+    "share": "Rezept teilen",
+    "mail": "E-Mail",
+    "more": "Mehr Apps",
+    "copy": "Link kopieren",
+    "copied": "Link kopiert",
+    "manual": "Manuell kopieren",
+    "ingredients": "Zutaten",
+    "method": "Zubereitung",
+    "storage": "Aufbewahrung",
+    "nutrition": "Nährwerte",
+    "serves": "Für # Personen",
+    "kitchen": "Aus meiner Küche",
+    "bio": "Auf Stirring Things Up sammle ich Rezepte, die ich immer wieder koche. Manche stammen von meiner Oma, etwa ihr großer Topf Milchreis. An anderen, wie meinem Karamellpopcorn, habe ich jahrelang getüftelt.",
+    "tip": "Speichere Rezepte in diesem Browser und hake beim Kochen die Zutaten ab.",
+    "explore": "Rezepte entdecken",
+    "description": "Familienrezepte von Omas Milchreis bis zum selbst gemachten Karamellpopcorn."
+  },
+  "recipes": {
+    "apple-and-oat-waffles": {
+      "title": "Apfel-Hafer-Waffeln",
+      "category": "Frühstück",
+      "yield": "30 Waffeln",
+      "intro": "Diese Waffeln mit geriebenen Äpfeln, Haferflocken und Rosinen habe ich durch die Oma meiner Frau kennengelernt. Sie kommen direkt aus dem Gefrierfach in den Toaster.",
+      "story": [
+        "In ihrer Familie heißen sie die „gesunden Waffeln“. Sie sind ganz anders als die klassischen Waffeln, die ich kenne. Die Haferflocken geben ihnen Biss und dank der vielen Äpfel bleiben sie innen weich, während die Ränder knusprig werden.",
+        "30 Waffeln klingen nach viel, aber ich mache bewusst einen Vorrat fürs Gefrierfach. Kurz in den Toaster und schon ist das schnelle Frühstück oder der Snack für zwischendurch fertig."
+      ],
+      "timing": "Plane 30 Minuten zum Einweichen und etwa eine Stunde zum Backen ein. Backzeit und Menge hängen vom Waffeleisen ab.",
+      "storage": "Auf einem Gitter vollständig auskühlen lassen. Die Waffeln stapeln und im verschlossenen Gefrierbeutel einfrieren. Gefroren toasten, bis sie knusprig und innen heiß sind.",
+      "nutrition": "Pro Waffel etwa 210 kcal, 7 g Eiweiß, 30 g Kohlenhydrate und 7 g Fett bei 30 Waffeln mit dem optionalen Zucker.",
+      "ingredients": [
+        "250 g Haferflocken",
+        "250 g Rosinen",
+        "Wasser zum Bedecken der Haferflocken und Rosinen",
+        "200 g Weizenmehl",
+        "300 g Magermilchpulver",
+        "3 g Salz oder nach Geschmack",
+        "3 g gemahlener Zimt oder nach Geschmack",
+        "150 g Zucker (optional)",
+        "6 Eier",
+        "250 ml Wasser für den Teig, aufgeteilt",
+        "200 g Butter, geschmolzen und etwas abgekühlt",
+        "600 g geriebene Äpfel, nach dem Entkernen und Reiben gewogen"
+      ],
+      "steps": [
+        "Haferflocken und Rosinen in einer Schüssel mit Wasser bedecken. 30 Minuten einweichen und in einem feinen Sieb abtropfen lassen.",
+        "Inzwischen die Butter schmelzen und etwas abkühlen lassen. Äpfel entkernen und reiben. Gegen Ende der Einweichzeit das Waffeleisen vorheizen.",
+        "Mehl, Milchpulver, Salz, Zimt und nach Belieben Zucker in einer großen Schüssel mischen.",
+        "Die Eier mit 200 ml Wasser verquirlen und die Butter unterschlagen. Mit den trockenen Zutaten verrühren. Abgetropfte Haferflocken, Rosinen und geriebene Äpfel unterheben.",
+        "Der Teig sollte sich löffeln und leicht verstreichen lassen. Ist er zu fest, die restlichen 50 ml Wasser nach und nach zugeben. Bei saftigen Äpfeln brauchst du vielleicht weniger.",
+        "Teig auf das heiße Eisen geben und am Rand etwas Platz lassen. Schließen und goldbraun durchbacken. Die erste Waffel in der Mitte prüfen und die Backzeit anpassen.",
+        "Die Waffeln nebeneinander auf ein Gitter legen. Warm servieren oder vor dem Einfrieren vollständig auskühlen lassen."
+      ]
+    },
+    "caramel-popcorn": {
+      "title": "Karamellpopcorn",
+      "category": "Snacks",
+      "intro": "Mit drei Maiskörnern teste ich die Temperatur des Öls. Sobald sie aufpoppen, kann der Rest in den Topf.",
+      "story": [
+        "Seit Jahren tüftle ich an meinem Popcorn aus dem Topf. An manchen Abenden mag ich es herzhaft, an anderen süß. Bis das Popcorn in die Schüssel kommt, sind beide Varianten gleich.",
+        "Von allen Ölen, die ich ausprobiert habe, funktioniert Sonnenblumenöl am besten. Erdnussöl oder Butterschmalz eignen sich auch.",
+        "Bei der süßen Variante habe ich gelernt, nicht gleich die ganze Schüssel zurück in den Topf zu kippen. Erst eine Schicht, gut umrühren, dann die nächste. So verteilt sich das Karamell besser und das Popcorn bleibt im Topf."
+      ],
+
+      "ingredients": [
+        "2 EL Sonnenblumenöl",
+        "Popcornmais für eine Lage auf dem Topfboden, dazu 3 Körner zum Testen",
+        "1–2 EL Butter, am besten Butterschmalz",
+        "3 EL Zucker"
+      ],
+      "steps": [
+        "Öl und 3 Maiskörner in einen hohen Topf mit dickem Boden geben. Den Deckel auflegen und bei mittlerer bis hoher Hitze erwärmen. Sobald alle 3 Körner aufgepoppt sind, mit einem Löffel herausnehmen.",
+        "Den Boden mit einer Lage Mais bedecken. Deckel auflegen und den Topf leicht schütteln, damit sich das Öl verteilt.",
+        "Wenn der Mais kräftig poppt, nach 30–60 Sekunden die Hitze etwas reduzieren. Den geschlossenen Topf gelegentlich schütteln. Vom Herd nehmen, wenn zwischen den Geräuschen ein paar Sekunden liegen.",
+        "Popcorn in eine große Schüssel geben. Den Topf etwas abkühlen lassen oder einen zweiten nehmen.",
+        "Butter bei mittlerer Hitze schmelzen. Zucker gleichmäßig auf den Boden streuen. Sobald er schmilzt, den Topf leicht schwenken. Vom Herd nehmen, sobald das Karamell hell bernsteinfarben ist.",
+        "Zügig eine Schicht Popcorn zugeben und mit einem Löffel unter das Karamell heben. Schichtweise fortfahren. Genug Platz zum Umrühren lassen, auch wenn etwas Popcorn in der Schüssel bleibt.",
+        "Zurück in die Schüssel geben und servieren."
+      ]
+    },
+    "grandmas-rice-pudding": {
+      "title": "Omas Milchreis",
+      "category": "Desserts",
+      "intro": "Immer wenn meine Oma uns besuchte, kochte sie einen großen Topf Milchreis. Bei mir sorgen Eier für die luftig-cremige Konsistenz.",
+      "story": [
+        "Von allen Gerichten meiner Oma ist mir dieses am besten in Erinnerung geblieben. Sie gab nur wenig Zucker in den Topf, damit jeder am Tisch mit dunkelbraunem Zucker nachsüßen konnte.",
+        "Ich nehme etwas mehr Zucker und gebe zwei Eier dazu. Das Eigelb macht den Milchreis so cremig wie Pudding. Der Trick ist, das Eiweiß steif zu schlagen und vorsichtig unterzuheben. So wird jeder Löffel herrlich leicht.",
+        "Wie sie koche ich immer einen großen Topf. Wenn ich schon fast eine Stunde rühre, möchte ich auch Nachschlag."
+      ],
+      "timing": "Wenn du den Reis einweichst, plane 30 Minuten zusätzlich ein.",
+      "storage": "Reste in flachen Behältern rasch abkühlen lassen, möglichst innerhalb einer Stunde. Im Kühlschrank aufbewahren und binnen 24 Stunden essen oder bis zu 3 Monate einfrieren. Im Kühlschrank auftauen.",
+      "nutrition": "Etwa 435 kcal, 12 g Eiweiß, 61 g Kohlenhydrate und 16 g Fett pro Portion mit Vollmilch und ohne braunen Zucker.",
+      "ingredients": [
+        "300 g Milchreis oder anderer stärkereicher Reis wie Risotto- oder Paellareis",
+        "60 g Butter",
+        "2 Liter Vollmilch (Magermilch geht auch)",
+        "Eine Prise Salz",
+        "2 Portionen Safran (optional)",
+        "150 g Zucker",
+        "2 TL Vanilleextrakt",
+        "2 pasteurisierte Eier, getrennt",
+        "Dunkelbrauner Zucker zum Servieren (optional)"
+      ],
+      "steps": [
+        "Reis abspülen. Für ein lockeres Ergebnis nach Belieben 30 Minuten in Wasser einweichen. Gut abtropfen lassen.",
+        "Butter in einem großen Topf mit dickem Boden bei mittlerer Hitze schmelzen. Reis wie bei einem Risotto eine Minute in der Butter rühren.",
+        "Milch, Salz und nach Belieben Safran zugeben. Vorsichtig aufkochen, Hitze reduzieren und 30 Minuten köcheln lassen. Alle paar Minuten über den Topfboden rühren, damit der Reis nicht ansetzt.",
+        "Zucker und Vanille einrühren. Weitere 5–10 Minuten köcheln lassen, bis der Reis ganz weich ist. Inzwischen das Eiweiß in einer sauberen, trockenen Schüssel steif schlagen.",
+        "Vom Herd nehmen und zwei Minuten ruhen lassen. Eigelb in einer kleinen Schüssel verquirlen und einen Löffel heißen Milchreis einrühren. Zurück in den Topf geben und verrühren. Eischnee mit einem Teigschaber vorsichtig von unten unterheben, bis keine weißen Streifen mehr zu sehen sind.",
+        "In eine große Schüssel füllen. Warm oder gekühlt mit etwas dunkelbraunem Zucker nach Belieben servieren."
+      ]
+    }
+  }
+}

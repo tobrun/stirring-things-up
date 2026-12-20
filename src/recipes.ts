@@ -1,5 +1,47 @@
 export const recipes = [
   {
+    slug: "apple-and-oat-waffles",
+    title: "Apple and Oat Waffles",
+    category: "Breakfast",
+    minutes: 90,
+    yield: "Makes 30 waffles",
+    intro:
+      "My spouse’s grandmother introduced me to these waffles. They’re packed with grated apple, oats and raisins, and they go straight from the freezer into the toaster.",
+    story: [
+      "In my spouse’s family, these are the “healthy waffles”. They’re quite different from the traditional waffles I’m used to. The oats give them a bit of chew, and there’s so much apple in the batter that the middle stays soft even when the edges turn crisp.",
+      "30 waffles might sound like a lot, but freezing them is part of the intention here. They are easy to pop in the toaster for a quick breakfast or a midday snack.",
+    ],
+    timing:
+      "Allow 30 minutes for soaking and about an hour to cook the batch. Timing and yield depend on the size of your waffle iron.",
+    storage:
+      "Cool the waffles completely on a wire rack. Stack them and freeze in a sealed freezer bag. Toast straight from frozen until crisp and hot through.",
+    nutrition:
+      "About 210 kcal, 7 g protein, 30 g carbs and 7 g fat per waffle, based on 30 waffles made with the optional sugar.",
+    ingredients: [
+      "250 g rolled oats",
+      "250 g raisins",
+      "Enough water to cover the oats and raisins",
+      "200 g plain flour",
+      "300 g (skimmed) milk powder",
+      "3 g salt, or to taste",
+      "3 g ground cinnamon, or to taste",
+      "150 g sugar (optional)",
+      "6 eggs",
+      "250 ml water for the batter, divided",
+      "200 g butter, melted and cooled slightly",
+      "600 g grated apple, weighed after coring and grating",
+    ],
+    steps: [
+      "Put the oats and raisins in a bowl and cover with water. Leave to soak for 30 minutes, then tip into a fine-mesh sieve and let the excess water drain away.",
+      "While the oats soak, melt the butter and set it aside to cool slightly. Core and grate the apples. Heat the waffle iron towards the end of the soaking time.",
+      "In a large mixing bowl, stir together the flour, skimmed milk powder, salt, cinnamon and sugar, if using.",
+      "Whisk the eggs with 200 ml of water, then whisk in the melted butter. Stir into the dry ingredients and fold in the drained oats, raisins and grated apple.",
+      "The batter should be thick enough to spoon onto the iron and soft enough to spread. If it feels stiff, stir in the remaining 50 ml of water a little at a time. Juicy apples may mean you don’t need it all.",
+      "Spoon the batter onto the hot waffle iron, leaving a little room around the edges. Close the lid and cook until golden and cooked through. Check the centre of the first waffle and adjust the cooking time for the rest of the batch.",
+      "Transfer the waffles to a wire rack in a single layer as you go. Serve warm or let them cool completely before freezing.",
+    ],
+  },
+  {
     slug: "caramel-popcorn",
     title: "Caramel Popcorn",
     category: "Snacks",
@@ -38,7 +80,7 @@ export const recipes = [
       "Every time my grandmother came to visit, she made a big pot of rice pudding. My version gets its light, custardy texture from the addition of eggs.",
     story: [
       "Of all the dishes I associate with my grandmother, this is the one I remember best. She went easy on the sugar in the pot so we could each sweeten our own bowl with dark brown sugar at the table.",
-      "I put a little more sugar in mine, and I add two eggs. The yolks give the pudding the richness of a custard. The trick is to whisk the whites until they hold stiff peaks, then gently fold them in. It’s what makes each spoonful so light and delightfull.",
+      "I put a little more sugar in mine, and I add two eggs. The yolks give the pudding the richness of a custard. The trick is to whisk the whites until they hold stiff peaks, then gently fold them in. It’s what makes each spoonful so light and delightful.",
       "I still make a big batch, just as she did. If I’m going to spend the better part of an hour stirring a pot, I want enough for seconds.",
     ],
     timing: "Allow an extra 30 minutes if you soak the rice.",

@@ -1,0 +1,22 @@
+---
+import { localize } from "../i18n";
+const { base, recipes, t } = localize(Astro.url.pathname);
+import Layout from "../Layout.astro";
+---
+
+<Layout title={t.about}>
+  <section class="hero">
+    <div>
+      <h1>{t.kitchen}</h1>
+      <p>{t.bio}</p>
+      <p>{t.tip}</p>
+      <a class="cta" href={base + "/recipes/"}>
+        {t.explore}
+      </a>
+    </div>
+    <img
+      src="/grandmas-rice-pudding.webp"
+      alt={recipes.find((r) => r.slug === "grandmas-rice-pudding")?.title ?? ""}
+    />
+  </section>
+</Layout>

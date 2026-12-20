@@ -530,10 +530,91 @@ li::marker {
   }
 }
 @media (max-width: 440px), (min-width: 761px) and (max-width: 1120px) {
-  .actions { gap: 8px; }
-  .actions button { width: 44px; height: 44px; flex: none; }
-  .actions .cta { padding: 0 16px; height: 44px; gap: 8px; font-size: 15px; }
+  .actions {
+    gap: 8px;
+  }
+  .actions button {
+    width: 44px;
+    height: 44px;
+    flex: none;
+  }
+  .actions .cta {
+    padding: 0 16px;
+    height: 44px;
+    gap: 8px;
+    font-size: 15px;
+  }
 }
 @media (max-width: 350px) {
-  .actions .cta svg { display: none; }
+  .actions .cta svg {
+    display: none;
+  }
+}
+.language summary {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  min-height: 44px;
+}
+.language .dropdown {
+  left: auto;
+  right: 0;
+  top: 100%;
+}
+.language [aria-current] {
+  background: #eeedde;
+  font-weight: 650;
+}
+.hero h1,
+.grid h3,
+#ingredients h2,
+.notes h3 {
+  hyphens: manual;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1030px) {
+  nav {
+    gap: 16px;
+  }
+  #saved span {
+    display: none;
+  }
+}
+@media (max-width: 860px) {
+  .desktop {
+    display: none;
+  }
+  .dropdown .mobile {
+    display: block !important;
+  }
+}
+@media (max-width: 760px) {
+  nav {
+    gap: clamp(7px, 3vw, 16px);
+  }
+  .language {
+    order: 2;
+  }
+  .language summary svg {
+    width: 14px;
+  }
+  .row {
+    gap: 12px;
+  }
+  .row a {
+    text-align: right;
+  }
+}
+@media (max-width: 370px) {
+  .brand {
+    font-size: 19px;
+  }
+  .language summary svg {
+    display: none;
+  }
+  nav {
+    gap: 8px;
+  }
 }

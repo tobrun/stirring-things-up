@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "language": "Taal",
+    "recipes": "Recepten",
+    "all": "Alle",
+    "allRecipes": "Alle recepten",
+    "about": "Over mij",
+    "saved": "Bewaard",
+    "search": "Recepten zoeken",
+    "savedRecipes": "Bewaarde recepten",
+    "close": "Sluiten",
+    "placeholder": "Zoek op gerecht of ingrediënt…",
+    "empty": "Tik op het bladwijzertje bij een recept om het hier te bewaren.",
+    "none": "Geen recepten gevonden. Probeer een ander ingrediënt.",
+    "latest": "Nieuwste recepten",
+    "viewAll": "Bekijk alles",
+    "featured": "Uitgelicht recept",
+    "view": "Bekijk recept",
+    "start": "Aan de slag",
+    "save": "Recept bewaren",
+    "print": "Recept afdrukken",
+    "share": "Recept delen",
+    "mail": "E-mail",
+    "more": "Meer apps",
+    "copy": "Link kopiëren",
+    "copied": "Link gekopieerd",
+    "manual": "Handmatig kopiëren",
+    "ingredients": "Ingrediënten",
+    "method": "Bereiding",
+    "storage": "Bewaren",
+    "nutrition": "Voedingswaarde",
+    "serves": "Voor # personen",
+    "kitchen": "In mijn keuken",
+    "bio": "Op Stirring Things Up verzamel ik de recepten die ik telkens weer maak. Sommige komen van mijn oma, zoals haar grote pot rijstpap. Aan andere, zoals mijn karamelpopcorn, heb ik jarenlang gesleuteld.",
+    "tip": "Bewaar recepten in deze browser en vink de ingrediënten af terwijl je kookt.",
+    "explore": "Ontdek recepten",
+    "description": "Familierecepten, van oma’s rijstpap tot zelfgemaakte karamelpopcorn."
+  },
+  "recipes": {
+    "apple-and-oat-waffles": {
+      "title": "Appel-haverwafels",
+      "category": "Ontbijt",
+      "yield": "30 wafels",
+      "intro": "De oma van mijn partner liet me kennismaken met deze wafels vol geraspte appel, havermout en rozijnen. Ze kunnen zo uit de diepvries in de broodrooster.",
+      "story": [
+        "In de familie van mijn partner heten dit de ‘gezonde wafels’. Ze zijn heel anders dan de traditionele wafels die ik gewend ben. De havermout geeft ze wat beet en door de vele appels blijft de binnenkant zacht terwijl de randjes krokant worden.",
+        "Dertig wafels lijkt veel, maar het is net de bedoeling om ze in te vriezen. Even in de broodrooster en je hebt een snel ontbijt of een tussendoortje voor ’s middags."
+      ],
+      "timing": "Reken op 30 minuten weken en ongeveer een uur bakken. De baktijd en het aantal wafels hangen af van je wafelijzer.",
+      "storage": "Laat volledig afkoelen op een rooster. Stapel de wafels en vries ze in een afgesloten diepvrieszak in. Rooster ze rechtstreeks uit de diepvries tot ze krokant en door en door warm zijn.",
+      "nutrition": "Per wafel ongeveer 210 kcal, 7 g eiwit, 30 g koolhydraten en 7 g vet, bij 30 wafels met de optionele suiker.",
+      "ingredients": [
+        "250 g havervlokken",
+        "250 g rozijnen",
+        "Water tot de havervlokken en rozijnen onderstaan",
+        "200 g tarwebloem",
+        "300 g melkpoeder van magere melk",
+        "3 g zout of naar smaak",
+        "3 g gemalen kaneel of naar smaak",
+        "150 g suiker (optioneel)",
+        "6 eieren",
+        "250 ml water voor het beslag, in twee keer",
+        "200 g boter, gesmolten en iets afgekoeld",
+        "600 g geraspte appel, gewogen na het verwijderen van het klokhuis en het raspen"
+      ],
+      "steps": [
+        "Zet de havervlokken en rozijnen in een kom onder water. Laat 30 minuten weken en laat uitlekken in een fijne zeef.",
+        "Smelt intussen de boter en laat wat afkoelen. Verwijder de klokhuizen en rasp de appels. Verwarm het wafelijzer tegen het einde van de weektijd.",
+        "Meng de bloem, het melkpoeder, het zout, de kaneel en eventueel de suiker in een grote kom.",
+        "Klop de eieren los met 200 ml water en klop de boter erdoor. Roer door de droge ingrediënten. Spatel de uitgelekte havervlokken, rozijnen en geraspte appel erdoor.",
+        "Het beslag moet dik genoeg zijn om op te scheppen maar makkelijk uit te strijken. Voeg als het te stijf is beetje bij beetje de resterende 50 ml water toe. Bij sappige appels heb je misschien niet alles nodig.",
+        "Schep beslag op het hete ijzer en laat de randen vrij. Sluit het ijzer en bak de wafels goudbruin en gaar. Controleer het midden van de eerste wafel en pas de baktijd aan.",
+        "Leg de wafels naast elkaar op een rooster. Serveer warm of laat volledig afkoelen voor je ze invriest."
+      ]
+    },
+    "caramel-popcorn": {
+      "title": "Karamelpopcorn",
+      "category": "Snacks",
+      "intro": "Ik begin met drie maïskorrels om de temperatuur van de olie te testen. Zodra ze poffen, mag de rest erbij.",
+      "story": [
+        "Ik sleutel al jaren aan mijn popcorn uit de kookpot. Soms heb ik zin in hartig, soms in zoet. Tot de popcorn in de kom gaat, maak ik beide versies op dezelfde manier.",
+        "Van alle oliën die ik geprobeerd heb, geeft zonnebloemolie het beste resultaat. Arachideolie of geklaarde boter werkt ook goed.",
+        "Bij de zoete versie heb ik geleerd om niet de hele kom ineens terug in de pot te kieperen. Eerst een laagje, goed roeren, dan nog een laagje. Zo verdeel je de karamel beter en blijft de popcorn in de pot."
+      ],
+
+      "ingredients": [
+        "2 el zonnebloemolie",
+        "Pofmaïs om de bodem in één laag te bedekken, plus 3 korrels om de olie te testen",
+        "1–2 el boter, liefst geklaard",
+        "3 el kristalsuiker"
+      ],
+      "steps": [
+        "Doe de olie en 3 maïskorrels in een diepe pot met dikke bodem. Zet het deksel erop en verhit op middelhoog tot hoog vuur. Schep de 3 korrels eruit zodra ze allemaal gepoft zijn.",
+        "Bedek de bodem met één laag maïskorrels. Zet het deksel terug en schud zachtjes zodat de olie zich verdeelt.",
+        "Laat de maïs 30–60 seconden goed poffen en zet het vuur dan wat lager. Schud de gesloten pot af en toe. Haal van het vuur als er telkens een paar seconden tussen de plofjes zitten.",
+        "Giet de popcorn in een grote kom. Laat de pot wat afkoelen of neem een tweede pot.",
+        "Smelt de boter op middelhoog vuur. Strooi de suiker gelijkmatig over de bodem. Zwenk de pot voorzichtig zodra de suiker smelt. Haal van het vuur zodra de karamel licht amberkleurig is.",
+        "Doe er snel een laag popcorn bij en schep die met een lepel door de karamel. Herhaal laag voor laag. Hou genoeg ruimte om te roeren, ook als er nog popcorn in de kom zit.",
+        "Doe de popcorn terug in de kom en serveer."
+      ]
+    },
+    "grandmas-rice-pudding": {
+      "title": "Oma’s rijstpap",
+      "category": "Desserts",
+      "intro": "Telkens als mijn oma op bezoek kwam, maakte ze een grote pot rijstpap. In mijn versie zorgen de eieren voor een luchtige, romige textuur.",
+      "story": [
+        "Van alle gerechten die me aan mijn oma doen denken, herinner ik me dit het best. Ze deed weinig suiker in de pot zodat iedereen aan tafel zelf donkerbruine suiker aan zijn kommetje kon toevoegen.",
+        "Ik gebruik wat meer suiker en voeg twee eieren toe. De dooiers maken de rijstpap zo romig als pudding. De truc is om de eiwitten stijf te kloppen en er voorzichtig door te spatelen. Zo wordt elke hap heerlijk luchtig.",
+        "Net als zij maak ik nog altijd een grote pot. Als ik toch bijna een uur sta te roeren, wil ik genoeg om nog eens op te scheppen."
+      ],
+      "timing": "Reken op 30 minuten extra als je de rijst weekt.",
+      "storage": "Verdeel restjes over ondiepe bakjes en koel ze snel af, liefst binnen een uur. Bewaar in de koelkast en eet binnen 24 uur op of vries tot 3 maanden in. Laat ontdooien in de koelkast.",
+      "nutrition": "Ongeveer 435 kcal, 12 g eiwit, 61 g koolhydraten en 16 g vet per portie, met volle melk en zonder bruine suiker.",
+      "ingredients": [
+        "300 g dessertrijst of andere zetmeelrijke rijst, zoals risotto- of paellarijst",
+        "60 g boter",
+        "2 liter volle melk (magere melk kan ook)",
+        "Een snufje zout",
+        "2 doses saffraan (optioneel)",
+        "150 g kristalsuiker",
+        "2 tl vanille-extract",
+        "2 gepasteuriseerde eieren, gesplitst",
+        "Donkerbruine suiker voor erbij (optioneel)"
+      ],
+      "steps": [
+        "Spoel de rijst. Laat voor een luchtiger resultaat eventueel 30 minuten weken in water. Laat goed uitlekken.",
+        "Smelt de boter in een grote pot met dikke bodem op middelhoog vuur. Roer de rijst een minuut door de boter, zoals bij risotto.",
+        "Voeg melk, zout en eventueel saffraan toe. Breng zachtjes aan de kook, zet het vuur lager en laat 30 minuten sudderen. Roer om de paar minuten goed over de bodem zodat de rijst niet aanbrandt.",
+        "Roer de suiker en vanille erdoor. Laat nog 5–10 minuten sudderen tot de rijst helemaal zacht is. Klop intussen de eiwitten stijf in een schone, droge kom.",
+        "Haal van het vuur en laat een paar minuten rusten. Klop de dooiers los met een lepel hete rijstpap. Roer terug door de pot. Spatel het eiwit er voorzichtig van onder naar boven door tot er geen witte strepen meer zijn.",
+        "Schep de rijstpap in één grote kom. Serveer warm of koud, eventueel met donkerbruine suiker."
+      ]
+    }
+  }
+}

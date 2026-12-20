@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "language": "Idioma",
+    "recipes": "Recetas",
+    "all": "Todas",
+    "allRecipes": "Todas las recetas",
+    "about": "Sobre mí",
+    "saved": "Guardadas",
+    "search": "Buscar recetas",
+    "savedRecipes": "Recetas guardadas",
+    "close": "Cerrar",
+    "placeholder": "Busca un plato o ingrediente…",
+    "empty": "Pulsa el marcador de una receta para guardarla aquí.",
+    "none": "No hay resultados. Prueba con otro ingrediente.",
+    "latest": "Últimas recetas",
+    "viewAll": "Ver todas",
+    "featured": "Receta destacada",
+    "view": "Ver receta",
+    "start": "Cocinar",
+    "save": "Guardar receta",
+    "print": "Imprimir receta",
+    "share": "Compartir receta",
+    "mail": "Correo",
+    "more": "Más apps",
+    "copy": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "manual": "Copiar manualmente",
+    "ingredients": "Ingredientes",
+    "method": "Preparación",
+    "storage": "Conservación",
+    "nutrition": "Información nutricional",
+    "serves": "Para # personas",
+    "kitchen": "Sobre mi cocina",
+    "bio": "En Stirring Things Up guardo las recetas a las que siempre vuelvo. Algunas vienen de mi abuela, como su gran olla de arroz con leche. Otras, como las palomitas de caramelo, me llevaron años de pruebas en la cocina.",
+    "tip": "Guarda tus recetas en este navegador y marca los ingredientes mientras cocinas.",
+    "explore": "Explorar recetas",
+    "description": "Recetas de familia, desde el arroz con leche de la abuela hasta las palomitas de caramelo."
+  },
+  "recipes": {
+    "apple-and-oat-waffles": {
+      "title": "Gofres de manzana y avena",
+      "category": "Desayunos",
+      "yield": "30 gofres",
+      "intro": "La abuela de mi pareja me enseñó a hacer estos gofres con manzana rallada, avena y pasas. Van directamente del congelador a la tostadora.",
+      "story": [
+        "En la familia de mi pareja los llaman los «gofres saludables». Son muy distintos de los tradicionales que yo conocía. La avena les da textura y llevan tanta manzana que el centro queda tierno aunque los bordes estén crujientes.",
+        "Hacer 30 gofres parece mucho, pero la idea es congelarlos. Basta con tostarlos para tener un desayuno rápido o un tentempié a mediodía."
+      ],
+      "timing": "Calcula 30 minutos de remojo y una hora de cocción en total. El tiempo y la cantidad dependen del tamaño de la gofrera.",
+      "storage": "Deja enfriar en una rejilla. Apila los gofres y congélalos en una bolsa bien cerrada. Tuéstalos sin descongelar hasta que estén crujientes y calientes por dentro.",
+      "nutrition": "Por gofre, unas 210 kcal, 7 g de proteínas, 30 g de hidratos de carbono y 7 g de grasa, para 30 gofres con el azúcar opcional.",
+      "ingredients": [
+        "250 g de copos de avena",
+        "250 g de pasas",
+        "Agua para cubrir la avena y las pasas",
+        "200 g de harina de trigo común",
+        "300 g de leche desnatada en polvo",
+        "3 g de sal o al gusto",
+        "3 g de canela molida o al gusto",
+        "150 g de azúcar (opcional)",
+        "6 huevos",
+        "250 ml de agua para la masa, en dos partes",
+        "200 g de mantequilla derretida y templada",
+        "600 g de manzana, pesada sin corazón y ya rallada"
+      ],
+      "steps": [
+        "Cubre la avena y las pasas con agua. Déjalas en remojo 30 minutos y escúrrelas en un colador de malla fina.",
+        "Mientras tanto, derrite la mantequilla y deja que se temple. Descorazona y ralla las manzanas. Precalienta la gofrera poco antes de terminar el remojo.",
+        "Mezcla en un bol grande la harina, la leche en polvo, la sal, la canela y el azúcar si lo usas.",
+        "Bate los huevos con 200 ml de agua y añade la mantequilla sin dejar de batir. Mezcla con los ingredientes secos e incorpora la avena y las pasas escurridas y la manzana rallada.",
+        "La masa debe poder cogerse con una cuchara y extenderse fácilmente. Si queda espesa, añade poco a poco los 50 ml de agua restantes. Si la manzana está muy jugosa, quizá no haga falta toda.",
+        "Reparte la masa en la gofrera caliente dejando un margen. Cierra y cocina hasta que los gofres estén dorados y hechos por dentro. Comprueba el centro del primero y ajusta el tiempo para los demás.",
+        "Colócalos en una rejilla sin amontonarlos. Sírvelos calientes o deja que se enfríen del todo antes de congelarlos."
+      ]
+    },
+    "caramel-popcorn": {
+      "title": "Palomitas de caramelo",
+      "category": "Aperitivos",
+      "intro": "Empiezo con solo tres granos de maíz para comprobar la temperatura del aceite. Cuando estallan, ya puedo añadir el resto.",
+      "story": [
+        "Llevo años perfeccionando mis palomitas en la olla. Unas noches me apetecen saladas y otras dulces. Hasta que pasan al bol, las preparo igual.",
+        "De todos los aceites que he probado, el de girasol es el que mejor me funciona. El aceite de cacahuete y la mantequilla clarificada también dan buen resultado.",
+        "Para las dulces he aprendido a resistir la tentación de volcar todo el bol de golpe. Añado una capa, remuevo bien y añado otra. Así reparto mejor el caramelo sin que se salgan las palomitas."
+      ],
+
+      "ingredients": [
+        "2 cucharadas de aceite de girasol",
+        "Maíz para palomitas, suficiente para cubrir el fondo en una sola capa, más 3 granos de prueba",
+        "1–2 cucharadas de mantequilla, preferiblemente clarificada",
+        "3 cucharadas de azúcar blanco"
+      ],
+      "steps": [
+        "Pon el aceite y 3 granos en una olla profunda de fondo grueso. Tapa y calienta a fuego medio-alto. Cuando estallen los 3, retíralos con una cuchara.",
+        "Cubre el fondo con una sola capa de granos. Tapa y agita suavemente la olla para repartir el aceite.",
+        "Cuando empiecen a estallar con fuerza, espera 30–60 segundos y baja un poco el fuego. Agita la olla tapada de vez en cuando. Retírala del fuego cuando pasen un par de segundos entre estallidos.",
+        "Pasa las palomitas a un bol grande. Deja enfriar un poco la olla o usa otra.",
+        "Derrite la mantequilla a fuego medio. Reparte el azúcar por el fondo. Al fundirse, mueve la olla en círculos para que se dore por igual. Retira del fuego en cuanto tome un color ámbar claro.",
+        "Añade enseguida una capa de palomitas y mézclala con el caramelo con una cuchara. Repite capa a capa. Deja espacio para remover aunque queden algunas en el bol.",
+        "Vuelve a poner las palomitas en el bol y sirve."
+      ]
+    },
+    "grandmas-rice-pudding": {
+      "title": "Arroz con leche de la abuela",
+      "category": "Postres",
+      "intro": "Cada vez que mi abuela venía a vernos, preparaba una olla enorme de arroz con leche. En mi versión, los huevos le dan una textura ligera y cremosa.",
+      "story": [
+        "De todos los platos de mi abuela, este es el que mejor recuerdo. Ponía poco azúcar en la olla para que cada uno endulzara su cuenco con azúcar moreno oscuro en la mesa.",
+        "Yo añado algo más de azúcar y dos huevos. Las yemas le dan la cremosidad de unas natillas. El truco está en montar las claras a punto de nieve firme e incorporarlas con suavidad. Así cada cucharada queda ligera y deliciosa.",
+        "Sigo preparando una olla grande, como ella. Si voy a pasar casi una hora removiendo, quiero que haya para repetir."
+      ],
+      "timing": "Si remojas el arroz, calcula 30 minutos más.",
+      "storage": "Reparte las sobras en recipientes poco profundos y enfríalas rápido, a ser posible en una hora. Guarda en la nevera y consume en 24 horas o congela hasta 3 meses. Descongela en la nevera.",
+      "nutrition": "Por ración, unas 435 kcal, 12 g de proteínas, 61 g de hidratos de carbono y 16 g de grasa, con leche entera y sin azúcar moreno.",
+      "ingredients": [
+        "300 g de arroz para postres u otro rico en almidón, como el de risotto o paella",
+        "60 g de mantequilla",
+        "2 litros de leche entera (también sirve desnatada)",
+        "Una pizca de sal",
+        "2 sobrecitos de azafrán (opcional)",
+        "150 g de azúcar blanco",
+        "2 cucharaditas de extracto de vainilla",
+        "2 huevos pasteurizados, claras y yemas separadas",
+        "Azúcar moreno oscuro para servir (opcional)"
+      ],
+      "steps": [
+        "Lava el arroz. Si tienes tiempo, déjalo en remojo 30 minutos para que quede más esponjoso. Escúrrelo bien.",
+        "Derrite la mantequilla en una olla grande de fondo grueso a fuego medio. Remueve el arroz en la mantequilla durante un minuto, como para un risotto.",
+        "Añade la leche, la sal y el azafrán si lo usas. Cuando rompa a hervir suavemente, baja el fuego y cuece 30 minutos. Remueve cada pocos minutos pasando la cuchara por el fondo para que no se pegue.",
+        "Añade el azúcar y la vainilla. Cuece otros 5–10 minutos hasta que el arroz esté tierno. Mientras tanto, monta las claras a punto de nieve firme en un bol limpio y seco.",
+        "Retira del fuego y deja reposar un par de minutos. Bate las yemas en un cuenco y añade una cucharada de arroz caliente sin dejar de batir. Vierte la mezcla en la olla y remueve. Incorpora las claras con una espátula, de abajo arriba, hasta que no queden vetas blancas.",
+        "Pasa el arroz a una fuente grande. Sirve templado o frío con azúcar moreno oscuro al gusto."
+      ]
+    }
+  }
+}

@@ -1,20 +1,21 @@
 ---
+import { localize } from "./i18n";
+const { base, recipes, t } = localize(Astro.url.pathname);
 import { Bookmark } from "lucide-astro";
-import { recipes } from "./recipes";
 const { latest = false } = Astro.props;
 ---
 
 <div class="grid">
   {(latest ? recipes.slice(1, 4) : recipes).map((r) => (
-    <article data-kind={r.category}>
-      <a href={"/recipes/" + r.slug + "/"}>
+    <article data-kind={r.kind}>
+      <a href={base + "/recipes/" + r.slug + "/"}>
         <img src={"/" + r.slug + ".webp"} alt="" loading="lazy" />
         <small>
           {r.category}　·　{r.minutes} min
         </small>
         <h3>{r.title}</h3>
       </a>
-      <button data-save={r.slug} aria-label={"Save " + r.title}>
+      <button data-save={r.slug} aria-label={t.save + " · " + r.title}>
         <Bookmark size={19} />
       </button>
     </article>

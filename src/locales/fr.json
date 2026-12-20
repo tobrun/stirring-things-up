@@ -1,0 +1,135 @@
+{
+  "ui": {
+    "language": "Langue",
+    "recipes": "Recettes",
+    "all": "Toutes",
+    "allRecipes": "Toutes les recettes",
+    "about": "À propos",
+    "saved": "Favoris",
+    "search": "Rechercher une recette",
+    "savedRecipes": "Recettes favorites",
+    "close": "Fermer",
+    "placeholder": "Chercher un plat ou un ingrédient…",
+    "empty": "Touchez le signet d’une recette pour la retrouver ici.",
+    "none": "Aucune recette trouvée. Essayez un autre ingrédient.",
+    "latest": "Dernières recettes",
+    "viewAll": "Tout voir",
+    "featured": "Recette à la une",
+    "view": "Voir la recette",
+    "start": "En cuisine",
+    "save": "Enregistrer la recette",
+    "print": "Imprimer la recette",
+    "share": "Partager la recette",
+    "mail": "E-mail",
+    "more": "Autres applis",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "manual": "Copier manuellement",
+    "ingredients": "Ingrédients",
+    "method": "Préparation",
+    "storage": "Conservation",
+    "nutrition": "Valeurs nutritionnelles",
+    "serves": "Pour # personnes",
+    "kitchen": "Dans ma cuisine",
+    "bio": "Je rassemble ici les recettes que je refais sans cesse. Certaines me viennent de ma grand-mère, comme sa grande casserole de riz au lait. Pour d’autres, comme le pop-corn au caramel, il m’a fallu des années d’essais.",
+    "tip": "Enregistrez vos recettes dans ce navigateur et cochez les ingrédients au fil de la préparation.",
+    "explore": "Découvrir les recettes",
+    "description": "Des recettes de famille, du riz au lait de grand-mère au pop-corn au caramel."
+  },
+  "recipes": {
+    "apple-and-oat-waffles": {
+      "title": "Gaufres aux pommes et à l’avoine",
+      "category": "Petit-déjeuner",
+      "yield": "30 gaufres",
+      "intro": "C’est la grand-mère de ma compagne qui m’a fait découvrir ces gaufres aux pommes râpées, aux flocons d’avoine et aux raisins secs. Elles passent directement du congélateur au grille-pain.",
+      "story": [
+        "Dans sa famille, on les appelle les « gaufres santé ». Elles sont bien différentes des gaufres traditionnelles que je connais. L’avoine leur donne de la mâche et il y a tant de pommes que le cœur reste moelleux même quand les bords croustillent.",
+        "Trente gaufres, ça paraît beaucoup, mais le but est justement d’en congeler. Un tour au grille-pain et voilà un petit-déjeuner rapide ou un en-cas pour midi."
+      ],
+      "timing": "Comptez 30 minutes de trempage et environ une heure de cuisson pour toute la pâte. La durée et le nombre de gaufres dépendent du gaufrier.",
+      "storage": "Laissez refroidir sur une grille. Empilez les gaufres et congelez-les dans un sac de congélation fermé. Passez-les encore congelées au grille-pain jusqu’à ce qu’elles soient croustillantes et chaudes à cœur.",
+      "nutrition": "Pour 30 gaufres avec le sucre facultatif, environ 210 kcal, 7 g de protéines, 30 g de glucides et 7 g de lipides par gaufre.",
+      "ingredients": [
+        "250 g de flocons d’avoine",
+        "250 g de raisins secs",
+        "Eau pour couvrir les flocons et les raisins",
+        "200 g de farine de blé",
+        "300 g de lait écrémé en poudre",
+        "3 g de sel, selon votre goût",
+        "3 g de cannelle moulue, selon votre goût",
+        "150 g de sucre (facultatif)",
+        "6 œufs",
+        "250 ml d’eau pour la pâte, en deux fois",
+        "200 g de beurre fondu et tiédi",
+        "600 g de pommes, pesées après avoir retiré le cœur et râpé la chair"
+      ],
+      "steps": [
+        "Couvrez les flocons et les raisins d’eau dans un saladier. Laissez tremper 30 minutes, puis égouttez dans une passoire fine.",
+        "Pendant ce temps, faites fondre le beurre et laissez-le tiédir. Évidez et râpez les pommes. Préchauffez le gaufrier vers la fin du trempage.",
+        "Dans un grand saladier, mélangez la farine, le lait en poudre, le sel, la cannelle et éventuellement le sucre.",
+        "Fouettez les œufs avec 200 ml d’eau puis le beurre fondu. Mélangez aux ingrédients secs. Incorporez les flocons et les raisins égouttés, puis les pommes râpées.",
+        "La pâte doit se prendre à la cuillère et s’étaler facilement. Si elle est trop ferme, ajoutez progressivement les 50 ml d’eau restants. Avec des pommes juteuses, vous n’aurez peut-être pas besoin de tout verser.",
+        "Déposez la pâte dans le gaufrier chaud en laissant les bords libres. Fermez et faites cuire jusqu’à ce que les gaufres soient dorées et cuites à cœur. Vérifiez le centre de la première et ajustez la cuisson.",
+        "Déposez les gaufres sur une grille sans les empiler. Servez chaud ou laissez refroidir complètement avant de congeler."
+      ]
+    },
+    "caramel-popcorn": {
+      "title": "Pop-corn au caramel",
+      "category": "En-cas",
+      "intro": "Je commence avec trois grains de maïs pour tester la température de l’huile. Dès qu’ils éclatent, je peux verser le reste.",
+      "story": [
+        "Cela fait des années que je peaufine mon pop-corn à la casserole. Certains soirs, j’ai envie de salé, d’autres de sucré. Jusqu’au moment de verser le pop-corn dans le saladier, le procédé est le même.",
+        "Parmi toutes les huiles que j’ai essayées, celle de tournesol donne les meilleurs résultats. L’huile d’arachide ou le beurre clarifié conviennent aussi.",
+        "Pour la version sucrée, j’ai appris à résister à la tentation de tout reverser d’un coup. Une couche, un bon coup de cuillère et une autre couche. Le caramel se répartit mieux et le pop-corn reste dans la casserole."
+      ],
+
+      "ingredients": [
+        "2 c. à soupe d’huile de tournesol",
+        "Maïs à éclater pour couvrir le fond en une seule couche, plus 3 grains pour tester l’huile",
+        "1 à 2 c. à soupe de beurre, de préférence clarifié",
+        "3 c. à soupe de sucre en poudre"
+      ],
+      "steps": [
+        "Mettez l’huile et 3 grains dans une grande casserole profonde à fond épais. Couvrez et chauffez à feu moyen-vif. Quand les 3 grains ont éclaté, retirez-les à la cuillère.",
+        "Couvrez le fond d’une seule couche de grains. Remettez le couvercle et secouez doucement pour les enrober d’huile.",
+        "Quand les grains éclatent à bon rythme, attendez 30 à 60 secondes puis baissez légèrement le feu. Secouez de temps en temps sans découvrir. Retirez du feu quand deux secondes séparent les éclatements.",
+        "Versez le pop-corn dans un grand saladier. Laissez la casserole tiédir un peu ou prenez-en une autre.",
+        "Faites fondre le beurre à feu moyen. Répartissez le sucre sur le fond. Quand il fond, faites tourner doucement la casserole pour uniformiser la couleur. Retirez du feu dès que le caramel est ambré clair.",
+        "Ajoutez vite une couche de pop-corn et enrobez-la de caramel à la cuillère. Continuez couche par couche. Gardez assez de place pour remuer, quitte à laisser un peu de pop-corn dans le saladier.",
+        "Reversez dans le saladier et servez."
+      ]
+    },
+    "grandmas-rice-pudding": {
+      "title": "Riz au lait de grand-mère",
+      "category": "Desserts",
+      "intro": "Chaque fois que ma grand-mère venait nous voir, elle préparait une grande casserole de riz au lait. Dans ma version, les œufs lui donnent une texture légère et crémeuse.",
+      "story": [
+        "De tous les plats de ma grand-mère, c’est celui dont je me souviens le mieux. Elle sucrait peu le riz pour que chacun puisse ajouter de la cassonade brune dans son bol à table.",
+        "Je mets un peu plus de sucre et deux œufs. Les jaunes donnent l’onctuosité d’une crème anglaise. Le secret pour obtenir une texture si légère, c’est de monter les blancs en neige ferme et de les incorporer délicatement.",
+        "Comme elle, je prépare toujours une grande casserole. Quitte à passer près d’une heure à remuer, autant pouvoir se resservir."
+      ],
+      "timing": "Prévoyez 30 minutes de plus si vous faites tremper le riz.",
+      "storage": "Répartissez les restes dans des récipients peu profonds et refroidissez-les vite, idéalement en une heure. Gardez au frais et consommez dans les 24 heures ou congelez jusqu’à 3 mois. Décongelez au réfrigérateur.",
+      "nutrition": "Environ 435 kcal, 12 g de protéines, 61 g de glucides et 16 g de lipides par portion, avec du lait entier et sans cassonade.",
+      "ingredients": [
+        "300 g de riz pour dessert ou de riz riche en amidon, pour risotto ou paella par exemple",
+        "60 g de beurre",
+        "2 litres de lait entier (ou écrémé)",
+        "Une pincée de sel",
+        "2 dosettes de safran (facultatif)",
+        "150 g de sucre en poudre",
+        "2 c. à café d’extrait de vanille",
+        "2 œufs pasteurisés, blancs et jaunes séparés",
+        "Cassonade brune pour servir (facultatif)"
+      ],
+      "steps": [
+        "Rincez le riz. Pour un résultat plus léger, faites-le tremper 30 minutes si vous avez le temps. Égouttez bien.",
+        "Faites fondre le beurre à feu moyen dans une grande casserole à fond épais. Remuez le riz dans le beurre pendant une minute, comme pour un risotto.",
+        "Ajoutez le lait, le sel et éventuellement le safran. Portez à légère ébullition, baissez le feu et laissez frémir 30 minutes. Remuez régulièrement en raclant le fond pour éviter que le riz n’attache.",
+        "Ajoutez le sucre et la vanille. Poursuivez la cuisson 5 à 10 minutes jusqu’à ce que le riz soit bien tendre. Pendant ce temps, montez les blancs en neige ferme dans un bol propre et sec.",
+        "Hors du feu, laissez reposer deux minutes. Battez les jaunes dans un bol avec une cuillerée de riz chaud. Reversez dans la casserole en remuant. Incorporez les blancs à la spatule en soulevant la masse jusqu’à disparition des traces blanches.",
+        "Versez dans un grand saladier. Servez tiède ou froid, avec un peu de cassonade brune si vous aimez."
+      ]
+    }
+  }
+}

@@ -1,26 +1,23 @@
 ---
-import Layout from "../../Layout.astro";
-import Hero from "../../Hero.astro";
-import { recipes } from "../../recipes";
-export function getStaticPaths() {
-  return recipes.map((recipe) => ({
-    params: { slug: recipe.slug },
-    props: { recipe },
-  }));
-}
-const { recipe } = Astro.props;
+import { localize } from "../i18n";
+const { recipes, t } = localize(Astro.url.pathname);
+import Layout from "../Layout.astro";
+import Hero from "../Hero.astro";
+const recipe = recipes.find((r) => r.slug === Astro.props.slug)!;
 ---
 
 <Layout title={recipe.title} description={recipe.intro} image={recipe.slug}>
   <Hero recipe={recipe} />
   {recipe.story && (
     <div class="story">
-      {recipe.story.map((paragraph) => <p>{paragraph}</p>)}
+      {recipe.story.map((paragraph) => (
+        <p>{paragraph}</p>
+      ))}
     </div>
   )}
   <section id="ingredients">
     <div>
-      <h2>Ingredients</h2>
+      <h2>{t.ingredients}</h2>
       {recipe.ingredients.map((item) => (
         <label>
           <input type="checkbox" />
@@ -29,7 +26,7 @@ const { recipe } = Astro.props;
       ))}
     </div>
     <div>
-      <h2>Method</h2>
+      <h2>{t.method}</h2>
       {recipe.timing && <p class="timing">{recipe.timing}</p>}
       <ol>
         {recipe.steps.map((step) => (
@@ -40,8 +37,18 @@ const { recipe } = Astro.props;
   </section>
   {(recipe.storage || recipe.nutrition) && (
     <aside class="notes">
-      {recipe.storage && <div><h3>Keeping leftovers</h3><p>{recipe.storage}</p></div>}
-      {recipe.nutrition && <div><h3>Nutrition</h3><p>{recipe.nutrition}</p></div>}
+      {recipe.storage && (
+        <div>
+          <h3>{t.storage}</h3>
+          <p>{recipe.storage}</p>
+        </div>
+      )}
+      {recipe.nutrition && (
+        <div>
+          <h3>{t.nutrition}</h3>
+          <p>{recipe.nutrition}</p>
+        </div>
+      )}
     </aside>
   )}
 </Layout>
@@ -58,7 +65,8 @@ const { recipe } = Astro.props;
     max-width: none;
     margin-bottom: 1em;
   }
-  .timing, .notes p {
+  .timing,
+  .notes p {
     max-width: none;
     font-size: 1rem;
   }
@@ -70,10 +78,19 @@ const { recipe } = Astro.props;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 0 6%;
   }
-  .notes p { margin-top: 0.75rem; }
+  .notes p {
+    margin-top: 0.75rem;
+  }
   @media print {
-    .story { display: none; }
-    .notes div { break-inside: avoid; }
-    .timing, .notes p { font-size: 11pt; }
+    .story {
+      display: none;
+    }
+    .notes div {
+      break-inside: avoid;
+    }
+    .timing,
+    .notes p {
+      font-size: 11pt;
+    }
   }
 </style>

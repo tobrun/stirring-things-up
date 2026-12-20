@@ -1,30 +1,48 @@
 ---
+import { localize, languages, locales, prefix } from "./i18n";
+const { lang, base, page, recipes, categories, t } = localize(
+  Astro.url.pathname,
+);
 import "@fontsource-variable/newsreader";
 import "@fontsource-variable/dm-sans";
 import "./style.css";
-import { recipes } from "./recipes";
 import { Search, Bookmark, X, Menu, ChevronDown } from "lucide-astro";
 const {
   title,
   image = recipes[0].slug,
-  description = "Family recipes and homemade favourites, from Grandma’s rice pudding to stovetop caramel popcorn.",
+  description = t.description,
 } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = new URL(base + page, Astro.site);
 const preview = new URL("/social/" + image + ".jpg", Astro.site);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? title+' | ' : ''}Stirring Things Up</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {locales.map((code) => (
+      <link
+        rel="alternate"
+        hreflang={code}
+        href={new URL(prefix(code) + page, Astro.site)}
+      />
+    ))}
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={new URL(page, Astro.site)}
+    />
     <meta property="og:url" content={canonical.href} />
     <meta property="og:site_name" content="Stirring Things Up" />
     <meta property="og:title" content={title || "Stirring Things Up"} />
-    <meta property="og:type" content={Astro.props.image ? "article" : "website"} />
+    <meta
+      property="og:type"
+      content={Astro.props.image ? "article" : "website"}
+    />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={preview.href} />
     <meta property="og:image:width" content="1200" />
@@ -35,37 +53,54 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
   <body>
     <header>
       <nav class="wrap">
-        <a class="brand" href="/">
+        <a class="brand" href={base + "/"}>
           <img src="/whisk.svg" width="46" height="50" alt="" />
           Stirring Things Up
         </a>
         <details>
-          <summary aria-label="Recipe menu">
+          <summary aria-label={t.recipes}>
             <span>
-              Recipes <ChevronDown size={16} />
+              {t.recipes} <ChevronDown size={16} />
             </span>
             <Menu class="mobile" />
           </summary>
           <div class="dropdown">
-            <a href="/recipes/">All recipes</a>
-            {recipes.map((r) => (
-              <a href={"/recipes/?category=" + r.category}>{r.category}</a>
+            <a href={base + "/recipes/"}>{t.allRecipes}</a>
+            {categories.map(([kind, label]) => (
+              <a href={base + "/recipes/?category=" + kind}>{label}</a>
             ))}
-            <a class="mobile" href="/about/">
-              About
+            <a class="mobile" href={base + "/about/"}>
+              {t.about}
             </a>
           </div>
         </details>
-        <a class="desktop" href="/about/">
-          About
+        <a class="desktop" href={base + "/about/"}>
+          {t.about}
         </a>
-        <button id="search" aria-label="Search recipes">
+        <button id="search" aria-label={t.search}>
           <Search />
         </button>
-        <button id="saved" aria-label="Saved recipes">
+        <button id="saved" aria-label={t.savedRecipes}>
           <Bookmark />
-          <span>Saved</span>
+          <span>{t.saved}</span>
         </button>
+        <details class="language">
+          <summary aria-label={t.language + " · " + languages[lang]}>
+            {lang.toUpperCase()} <ChevronDown size={15} />
+          </summary>
+          <div class="dropdown">
+            {locales.map((code) => (
+              <a
+                lang={code}
+                hreflang={code}
+                aria-current={lang === code ? "page" : undefined}
+                href={prefix(code) + page}
+              >
+                {languages[code]}
+              </a>
+            ))}
+          </div>
+        </details>
       </nav>
     </header>
     <main class="wrap">
@@ -73,25 +108,28 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
     </main>
     <footer class="wrap">
       © {new Date().getFullYear()} Stirring Things Up{" "}
-      <a href="/about/">About</a>
+      <a href={base + "/about/"}>{t.about}</a>
     </footer>
-    <dialog id="library" aria-labelledby="heading">
-      <button id="close" aria-label="Close">
+    <dialog
+      id="library"
+      data-empty={t.empty}
+      data-none={t.none}
+      data-search={t.search}
+      data-saved={t.savedRecipes}
+      aria-labelledby="heading"
+    >
+      <button id="close" aria-label={t.close}>
         <X />
       </button>
       <h2 id="heading"></h2>
-      <input
-        type="search"
-        aria-label="Search recipes"
-        placeholder="Search by dish or ingredient…"
-      />
+      <input type="search" aria-label={t.search} placeholder={t.placeholder} />
       {recipes.map((r) => (
         <a
           data-result={r.slug}
           data-text={[r.title, r.category, ...r.ingredients]
             .join(" ")
             .toLowerCase()}
-          href={"/recipes/" + r.slug + "/"}
+          href={base + "/recipes/" + r.slug + "/"}
         >
           <img src={"/" + r.slug + ".webp"} alt="" width="78" height="62" />
           {r.title}
@@ -100,12 +138,16 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
       <p id="empty"></p>
     </dialog>
     <script>
-      const menu = document.querySelector("details")!;
-      document.addEventListener("click", (e) => {
-        if (!menu.contains(e.target as Node)) menu.open = false;
-      });
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") menu.open = false;
+      document
+        .querySelectorAll<HTMLAnchorElement>(".language a")
+        .forEach((a) => (a.href += location.search + location.hash));
+      document.querySelectorAll("nav details").forEach((menu) => {
+        document.addEventListener("click", (e) => {
+          if (!menu.contains(e.target as Node)) menu.open = false;
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") menu.open = false;
+        });
       });
       const dialog = document.querySelector<HTMLDialogElement>("#library")!;
       const input = dialog.querySelector("input")!;
@@ -134,26 +176,36 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
             } catch {}
           }),
       );
+      function normalize(value: string) {
+        return value
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/\p{M}/gu, "")
+          .replaceAll("œ", "oe")
+          .replaceAll("ß", "ss");
+      }
       function filter() {
         let count = 0;
         dialog.querySelectorAll<HTMLElement>("[data-result]").forEach((a) => {
           a.hidden = input.hidden
             ? !saved.has(a.dataset.result!)
-            : !a.dataset.text!.includes(input.value.trim().toLowerCase());
+            : !normalize(a.dataset.text!).includes(
+                normalize(input.value.trim()),
+              );
           if (!a.hidden) count++;
         });
         document.querySelector("#empty")!.textContent = count
           ? ""
           : input.hidden
-            ? "Tap the bookmark on a recipe to save it here."
-            : "No recipes found. Try another ingredient.";
+            ? dialog.dataset.empty!
+            : dialog.dataset.none!;
       }
       function openList(savedOnly: boolean) {
         input.hidden = savedOnly;
         input.value = "";
         document.querySelector("#heading")!.textContent = savedOnly
-          ? "Saved recipes"
-          : "Search recipes";
+          ? dialog.dataset.saved!
+          : dialog.dataset.search!;
         filter();
         dialog.showModal();
         if (!savedOnly) input.focus();

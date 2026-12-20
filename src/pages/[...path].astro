@@ -1,0 +1,34 @@
+---
+import { locales, prefix } from "../i18n";
+import { recipes } from "../recipes";
+import Home from "../views/Home.astro";
+import Index from "../views/Index.astro";
+import Recipe from "../views/Recipe.astro";
+import About from "../views/About.astro";
+
+export function getStaticPaths() {
+  return locales.flatMap((lang) =>
+    ["", "recipes", "about", ...recipes.map((r) => "recipes/" + r.slug)].map(
+      (route) => ({
+        params: {
+          path:
+            [prefix(lang).slice(1), route].filter(Boolean).join("/") ||
+            undefined,
+        },
+        props: { route },
+      }),
+    ),
+  );
+}
+const { route } = Astro.props;
+const Page =
+  route === ""
+    ? Home
+    : route === "recipes"
+      ? Index
+      : route === "about"
+        ? About
+        : Recipe;
+---
+
+<Page slug={route.split("/")[1]} />
