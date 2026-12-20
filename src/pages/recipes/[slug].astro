@@ -13,6 +13,11 @@ const { recipe } = Astro.props;
 
 <Layout title={recipe.title} description={recipe.intro}>
   <Hero recipe={recipe} />
+  {recipe.story && (
+    <div class="story">
+      {recipe.story.map((paragraph) => <p>{paragraph}</p>)}
+    </div>
+  )}
   <section id="ingredients">
     <div>
       <h2>Ingredients</h2>
@@ -25,6 +30,7 @@ const { recipe } = Astro.props;
     </div>
     <div>
       <h2>Method</h2>
+      {recipe.timing && <p class="timing">{recipe.timing}</p>}
       <ol>
         {recipe.steps.map((step) => (
           <li>{step}</li>
@@ -32,4 +38,42 @@ const { recipe } = Astro.props;
       </ol>
     </div>
   </section>
+  {(recipe.storage || recipe.nutrition) && (
+    <aside class="notes">
+      {recipe.storage && <div><h3>Keeping leftovers</h3><p>{recipe.storage}</p></div>}
+      {recipe.nutrition && <div><h3>Nutrition</h3><p>{recipe.nutrition}</p></div>}
+    </aside>
+  )}
 </Layout>
+
+<style>
+  .story {
+    max-width: 62ch;
+    margin: 3rem auto 0;
+    font: 400 clamp(21px, 2vw, 25px)/1.5 var(--serif);
+  }
+  .story p {
+    font: inherit;
+    color: var(--ink);
+    max-width: none;
+    margin-bottom: 1em;
+  }
+  .timing, .notes p {
+    max-width: none;
+    font-size: 1rem;
+  }
+  .notes {
+    border-top: 1px solid var(--line);
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 0 6%;
+  }
+  .notes p { margin-top: 0.75rem; }
+  @media print {
+    .story { display: none; }
+    .notes div { break-inside: avoid; }
+    .timing, .notes p { font-size: 11pt; }
+  }
+</style>

@@ -1,5 +1,41 @@
 export const recipes = [
   {
+    slug: "grandmas-rice-pudding",
+    title: "Grandma’s Rice Pudding",
+    category: "Desserts",
+    minutes: 60,
+    serves: 8,
+    intro:
+      "Every time my grandmother came to visit, she made a big pot of rice pudding. My version gets its light, custardy texture from two eggs.",
+    story: [
+      "Of all the dishes I associate with my grandmother, this is the one I remember best. She went easy on the sugar in the pot so we could each sweeten our own bowl at the table.",
+      "I put a little more sugar in mine, and I add two eggs. The yolks give the pudding the richness of a custard. The trick is to whisk the whites until they hold stiff peaks, then gently fold them in. It’s what makes each spoonful so light.",
+      "I still make a big batch, just as she did. If I’m going to spend the better part of an hour stirring a pot, I want enough for eight.",
+    ],
+    timing: "Allow an extra 30 minutes if you soak the rice.",
+    nutrition: "About 435 kcal, 12 g protein, 61 g carbs and 16 g fat per serving, made with whole milk and without the brown sugar.",
+    storage: "Divide leftovers into shallow containers and cool quickly, ideally within an hour. Refrigerate and eat within 24 hours, or freeze for up to 3 months. Thaw in the fridge.",
+    ingredients: [
+      "300 g dessert rice or another high-starch rice, such as risotto or paella rice",
+      "60 g butter",
+      "2 litres whole milk (skimmed works too)",
+      "A pinch of salt",
+      "Saffron (2 pods, optional)",
+      "150 g granulated sugar",
+      "2 tsp vanilla extract",
+      "2 pasteurised eggs, separated",
+      "Dark brown sugar, to serve (optional)",
+    ],
+    steps: [
+      "Rinse the rice. For fluffier grains, soak it in water for 30 minutes if you have time. Drain well.",
+      "Melt the butter in a large, heavy-bottomed pot over medium heat. Stir in the rice for a minute to coat the grains in butter, just as you would for risotto.",
+      "Pour in the milk and add the salt and saffron, if using. Bring to a gentle boil, then lower the heat and simmer for 30 minutes. Stir every few minutes, sweeping the spoon across the bottom so the rice doesn’t stick.",
+      "Stir in the granulated sugar and vanilla. Simmer for another 5–10 minutes, until the rice is tender all the way through. Meanwhile, whisk the egg whites in a clean, dry bowl until they hold stiff peaks.",
+      "Take the pot off the heat and let it stand for a couple of minutes. Beat the yolks in a small bowl, then whisk in a spoonful of hot pudding. Stir the yolk mixture back into the pot. Gently fold in the whites with a spatula, lifting from the bottom until the last white streaks disappear.",
+      "Spoon the pudding into eight bowls. Serve warm or chilled, with dark brown sugar on the table so everyone can help themselves.",
+    ],
+  },
+  {
     slug: "lemon-basil-pappardelle",
     title: "Lemon Basil Pappardelle",
     category: "Pasta",

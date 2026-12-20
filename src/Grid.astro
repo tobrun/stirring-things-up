@@ -5,7 +5,7 @@ const { latest = false } = Astro.props;
 ---
 
 <div class="grid">
-  {recipes.slice(latest ? 1 : 0).map((r) => (
+  {(latest ? recipes.slice(1, 4) : recipes).map((r) => (
     <article data-kind={r.category}>
       <a href={"/recipes/" + r.slug + "/"}>
         <img src={"/" + r.slug + ".webp"} alt="" loading="lazy" />
