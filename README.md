@@ -10,9 +10,6 @@ The first entry is featured on the homepage. The remaining entries appear
 in order below it. Use a lowercase, hyphenated slug and a landscape photo.
 Search includes ingredients and categories. Bookmarks use browser local storage.
 
-The four launch recipes are samples with AI-generated food images.
-Kitchen-test the instructions and timings before treating them as tested recipes.
-
 ## Deploy
 
 Vercel automatically deploys pushes to `main` to

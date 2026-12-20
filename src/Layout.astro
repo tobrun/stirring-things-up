@@ -6,8 +6,11 @@ import { recipes } from "./recipes";
 import { Search, Bookmark, X, Menu, ChevronDown } from "lucide-astro";
 const {
   title,
-  description = "Seasonal recipes for home cooks, from quick weeknight pasta to slow Sunday baking.",
+  image = recipes[0].slug,
+  description = "Family recipes and homemade favourites, from Grandma’s rice pudding to stovetop caramel popcorn.",
 } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const preview = new URL("/social/" + image + ".jpg", Astro.site);
 ---
 
 <!doctype html>
@@ -17,6 +20,16 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title ? title+' | ' : ''}Stirring Things Up</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:url" content={canonical.href} />
+    <meta property="og:site_name" content="Stirring Things Up" />
+    <meta property="og:title" content={title || "Stirring Things Up"} />
+    <meta property="og:type" content={Astro.props.image ? "article" : "website"} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={preview.href} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.svg" />
   </head>
   <body>
@@ -62,7 +75,7 @@ const {
       © {new Date().getFullYear()} Stirring Things Up{" "}
       <a href="/about/">About</a>
     </footer>
-    <dialog aria-labelledby="heading">
+    <dialog id="library" aria-labelledby="heading">
       <button id="close" aria-label="Close">
         <X />
       </button>
@@ -94,7 +107,7 @@ const {
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") menu.open = false;
       });
-      const dialog = document.querySelector("dialog")!;
+      const dialog = document.querySelector<HTMLDialogElement>("#library")!;
       const input = dialog.querySelector("input")!;
       const saved = new Set<string>();
       try {

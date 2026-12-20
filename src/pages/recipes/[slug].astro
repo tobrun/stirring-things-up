@@ -11,7 +11,7 @@ export function getStaticPaths() {
 const { recipe } = Astro.props;
 ---
 
-<Layout title={recipe.title} description={recipe.intro}>
+<Layout title={recipe.title} description={recipe.intro} image={recipe.slug}>
   <Hero recipe={recipe} />
   {recipe.story && (
     <div class="story">

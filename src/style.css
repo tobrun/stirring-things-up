@@ -529,3 +529,11 @@ li::marker {
     line-height: 1.3;
   }
 }
+@media (max-width: 440px), (min-width: 761px) and (max-width: 1120px) {
+  .actions { gap: 8px; }
+  .actions button { width: 44px; height: 44px; flex: none; }
+  .actions .cta { padding: 0 16px; height: 44px; gap: 8px; font-size: 15px; }
+}
+@media (max-width: 350px) {
+  .actions .cta svg { display: none; }
+}

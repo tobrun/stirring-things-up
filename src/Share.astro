@@ -1,0 +1,119 @@
+---
+import { siFacebook, siPinterest, siWhatsapp, siX } from "simple-icons";
+import { Link, Mail, Share2, X } from "lucide-astro";
+
+const { recipe } = Astro.props;
+const url = new URL(`/recipes/${recipe.slug}/`, Astro.site).href;
+const media = new URL(`/${recipe.slug}.webp`, Astro.site).href;
+const title = recipe.title + " | Stirring Things Up";
+const text = title + " " + url;
+const platforms = [
+  [siWhatsapp, "https://wa.me/?" + new URLSearchParams({ text })],
+  [siPinterest, "https://www.pinterest.com/pin/create/button/?" +
+    new URLSearchParams({ url, media, description: title + " — " + recipe.intro })],
+  [siFacebook, "https://www.facebook.com/sharer/sharer.php?" + new URLSearchParams({ u: url })],
+  [siX, "https://twitter.com/intent/tweet?" + new URLSearchParams({ text: title, url })],
+] as const;
+---
+
+<dialog id="share-dialog" aria-labelledby="share-heading" data-url={url} data-title={title}>
+  <form method="dialog"><button aria-label="Close sharing"><X /></button></form>
+  <h2 id="share-heading">Share recipe</h2>
+  <div class="dish">
+    <img src={"/" + recipe.slug + ".webp"} alt="" width="80" height="66" />
+    {recipe.title}
+  </div>
+  <div class="choices">
+    {platforms.map(([icon, href]) => (
+      <a href={href} target="_blank" rel="noopener noreferrer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d={icon.path} />
+        </svg>
+        {icon.title}
+      </a>
+    ))}
+    <a href={"mailto:?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(recipe.intro + "\n\n" + url)}>
+      <Mail size={20} />Email
+    </a>
+    <button id="native" hidden><Share2 size={20} />More apps</button>
+    <button id="copy"><Link size={20} /><span aria-live="polite">Copy link</span></button>
+  </div>
+  <input hidden readonly value={url} aria-label="Recipe link to copy manually" />
+</dialog>
+
+<script>
+  const modal = document.querySelector<HTMLDialogElement>("#share-dialog")!;
+  const { url, title } = modal.dataset;
+  const native = modal.querySelector<HTMLButtonElement>("#native")!;
+  const copy = modal.querySelector<HTMLButtonElement>("#copy")!;
+  const label = copy.querySelector("span")!;
+  const manual = modal.querySelector("input")!;
+  document.querySelector("#share")!.addEventListener("click", () => {
+    manual.hidden = true;
+    label.textContent = "Copy link";
+    modal.showModal();
+  });
+  modal.onclick = (event) => {
+    if (event.target === modal && !modal.matches(":hover")) modal.close();
+  };
+  native.hidden = typeof navigator.share !== "function";
+  native.onclick = async () => {
+    try {
+      await navigator.share({ title, url });
+      modal.close();
+    } catch (error) {
+      if (!(error instanceof DOMException && error.name === "AbortError")) {
+        native.hidden = true;
+        copy.focus();
+      }
+    }
+  };
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(url!);
+      label.textContent = "Link copied";
+    } catch {
+      manual.hidden = false;
+      manual.select();
+      label.textContent = "Copy manually";
+    }
+  };
+</script>
+
+<style>
+  form { float: right; }
+  form button { padding: 8px; margin: -6px; }
+  .dish {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font: 480 24px/1.1 var(--serif);
+    margin-bottom: 22px;
+  }
+  img { border-radius: 4px; }
+  .choices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .choices > * {
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 14px;
+    font-size: 15px;
+  }
+  .choices > :hover { background: #eeedde; }
+  .choices svg { color: var(--green); }
+  #copy {
+    grid-column: 1 / -1;
+    background: var(--green);
+    color: white;
+    justify-content: center;
+  }
+  #copy:hover { background: #394322; }
+  #copy svg { color: inherit; }
+  input { margin: 12px 0 0; }
+  @media (max-width: 420px) {
+    .choices > * { padding: 12px 6px; font-size: 14px; gap: 6px; }
+  }
+</style>

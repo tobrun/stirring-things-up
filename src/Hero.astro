@@ -1,5 +1,6 @@
 ---
-import { Clock, Users, Bookmark, ArrowRight, Printer } from "lucide-astro";
+import { Clock, Users, Bookmark, ArrowRight, Printer, Share2 } from "lucide-astro";
+import Share from "./Share.astro";
 const { recipe: r, featured = false } = Astro.props;
 const link = "/recipes/" + r.slug + "/";
 ---
@@ -23,6 +24,9 @@ const link = "/recipes/" + r.slug + "/";
       <button data-save={r.slug} aria-label={"Save " + r.title}>
         <Bookmark size={21} />
       </button>
+      <button id="share" aria-haspopup="dialog" aria-controls="share-dialog" aria-label="Share recipe" title="Share recipe">
+        <Share2 size={21} />
+      </button>
       {!featured && (
         <button aria-label="Print recipe" onclick="window.print()">
           <Printer />
@@ -34,3 +38,4 @@ const link = "/recipes/" + r.slug + "/";
     <img src={"/" + r.slug + ".webp"} alt={r.title} fetchpriority="high" />
   </a>
 </section>
+<Share recipe={r} />

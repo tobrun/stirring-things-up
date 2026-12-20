@@ -1,2 +1,2 @@
 import { defineConfig } from "astro/config";
-export default defineConfig({ devToolbar: { enabled: false } });
+export default defineConfig({ site: "https://stirringthingsup.com", devToolbar: { enabled: false } });
