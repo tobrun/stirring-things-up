@@ -1,0 +1,97 @@
+export const recipes = [
+  {
+    slug: "lemon-basil-pappardelle",
+    title: "Lemon Basil Pappardelle",
+    category: "Pasta",
+    minutes: 25,
+    serves: 4,
+    intro:
+      "Silky ribbons of pasta tossed with fresh basil, lemon zest, and a buttery Parmesan sauce.",
+    ingredients: [
+      "400 g dried pappardelle",
+      "Salt for the pasta water",
+      "2 unwaxed lemons",
+      "60 g unsalted butter",
+      "80 g Parmesan, finely grated",
+      "½ cup fresh basil leaves",
+      "Freshly ground black pepper",
+    ],
+    steps: [
+      "Bring a large pot of salted water to a boil. Meanwhile, finely zest both lemons and squeeze 3 tablespoons of juice.",
+      "Cook the pasta until just shy of al dente, following the packet timing. Scoop out a mug of cooking water before draining.",
+      "Melt the butter in a wide pan over low heat. Stir in the zest and cook for a minute. Add the pasta and ½ cup of the cooking water. Toss for a minute until glossy.",
+      "Take the pan off the heat. Toss in the Parmesan a handful at a time, adding splashes of cooking water to keep the sauce silky. Fold in the lemon juice and basil. Finish with black pepper and serve immediately.",
+    ],
+  },
+  {
+    slug: "tomato-burrata",
+    title: "Heirloom Tomatoes & Burrata",
+    category: "Salads",
+    minutes: 15,
+    serves: 4,
+    intro:
+      "Salt the tomatoes first. Their juices mingle with olive oil and vinegar to dress this simple summer salad.",
+    ingredients: [
+      "600 g mixed heirloom and cherry tomatoes",
+      "½ tsp flaky sea salt",
+      "1 tbsp red wine vinegar",
+      "3 tbsp extra virgin olive oil",
+      "200 g burrata",
+      "A handful of basil leaves",
+      "Black pepper",
+    ],
+    steps: [
+      "Slice the large tomatoes and halve the small ones. Spread on a platter, sprinkle with salt and leave for 10 minutes.",
+      "Whisk together the vinegar and olive oil with a spoonful of the tomato juices.",
+      "Tear the burrata over the tomatoes. Spoon the dressing over everything and scatter with basil and black pepper.",
+    ],
+  },
+  {
+    slug: "peach-galette",
+    title: "Rustic Peach Galette",
+    category: "Baking",
+    minutes: 65,
+    serves: 6,
+    intro:
+      "A crisp, buttery crust folds around ripe peaches. Leave the skins on for a rosy edge to each slice.",
+    ingredients: [
+      "1 chilled round of shortcrust pastry, 30 cm",
+      "4 ripe but firm peaches",
+      "2 tbsp sugar",
+      "1 tbsp cornstarch",
+      "1 tsp lemon juice",
+      "1 tbsp milk",
+      "1 tbsp coarse sugar",
+    ],
+    steps: [
+      "Heat the oven to 200°C (400°F). Unroll the pastry onto a parchment-lined baking sheet.",
+      "Pit and thinly slice the peaches. Toss with sugar, cornstarch and lemon juice.",
+      "Arrange the fruit on the pastry, leaving a 4 cm border. Fold the edges inward, pleating as you go. Brush the crust with milk and sprinkle with coarse sugar.",
+      "Bake for 35–40 minutes until the juices bubble and the crust is golden. Cool for 10 minutes before slicing.",
+    ],
+  },
+  {
+    slug: "pea-mint-soup",
+    title: "Garden Pea & Mint Soup",
+    category: "Soups",
+    minutes: 25,
+    serves: 4,
+    intro:
+      "A bright green soup with a handful of fresh mint and a little cream. Keep the peas at a brief simmer to preserve their colour.",
+    ingredients: [
+      "2 tbsp olive oil",
+      "1 onion, diced",
+      "750 ml vegetable stock",
+      "600 g frozen peas",
+      "¼ cup fresh mint leaves",
+      "Salt and pepper",
+      "4 tbsp cream",
+      "½ cup croutons",
+    ],
+    steps: [
+      "Warm the oil in a saucepan. Soften the onion over medium heat for 7 minutes without letting it brown.",
+      "Pour in the stock and bring to a boil. Add the peas, return to a simmer and cook for 4 minutes until tender.",
+      "Remove from the heat, add the mint and blend with a stick blender until smooth. Season to taste. Divide among bowls and finish with cream and croutons.",
+    ],
+  },
+];

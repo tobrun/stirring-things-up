@@ -1,0 +1,36 @@
+---
+import { Clock, Users, Bookmark, ArrowRight, Printer } from "lucide-astro";
+const { recipe: r, featured = false } = Astro.props;
+const link = "/recipes/" + r.slug + "/";
+---
+
+<section class="hero">
+  <div>
+    <small class="tag">{featured ? "Featured recipe" : r.category}</small>
+    <h1>{r.title}</h1>
+    <p>{r.intro}</p>
+    <div class="meta">
+      <Clock size={19} />
+      {r.minutes} min <i></i>
+      <Users size={20} />
+      Serves {r.serves}
+    </div>
+    <div class="actions">
+      <a class="cta" href={featured ? link : "#ingredients"}>
+        {featured ? "View recipe" : "Start cooking"}
+        <ArrowRight size={20} />
+      </a>
+      <button data-save={r.slug} aria-label={"Save " + r.title}>
+        <Bookmark size={21} />
+      </button>
+      {!featured && (
+        <button aria-label="Print recipe" onclick="window.print()">
+          <Printer />
+        </button>
+      )}
+    </div>
+  </div>
+  <a href={featured ? link : "#ingredients"}>
+    <img src={"/" + r.slug + ".webp"} alt={r.title} fetchpriority="high" />
+  </a>
+</section>

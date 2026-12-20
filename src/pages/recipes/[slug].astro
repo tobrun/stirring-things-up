@@ -1,0 +1,35 @@
+---
+import Layout from "../../Layout.astro";
+import Hero from "../../Hero.astro";
+import { recipes } from "../../recipes";
+export function getStaticPaths() {
+  return recipes.map((recipe) => ({
+    params: { slug: recipe.slug },
+    props: { recipe },
+  }));
+}
+const { recipe } = Astro.props;
+---
+
+<Layout title={recipe.title} description={recipe.intro}>
+  <Hero recipe={recipe} />
+  <section id="ingredients">
+    <div>
+      <h2>Ingredients</h2>
+      {recipe.ingredients.map((item) => (
+        <label>
+          <input type="checkbox" />
+          <span>{item}</span>
+        </label>
+      ))}
+    </div>
+    <div>
+      <h2>Method</h2>
+      <ol>
+        {recipe.steps.map((step) => (
+          <li>{step}</li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,163 @@
+---
+import "@fontsource-variable/newsreader";
+import "@fontsource-variable/dm-sans";
+import "./style.css";
+import { recipes } from "./recipes";
+import { Search, Bookmark, X, Menu, ChevronDown } from "lucide-astro";
+const {
+  title,
+  description = "Seasonal recipes for home cooks, from quick weeknight pasta to slow Sunday baking.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title ? title+' | ' : ''}Stirring Things Up</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/sprig.svg" />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="/">
+          <img src="/sprig.svg" width="46" height="50" alt="" />
+          Stirring Things Up
+        </a>
+        <details>
+          <summary aria-label="Recipe menu">
+            <span>
+              Recipes <ChevronDown size={16} />
+            </span>
+            <Menu class="mobile" />
+          </summary>
+          <div class="dropdown">
+            <a href="/recipes/">All recipes</a>
+            {recipes.map((r) => (
+              <a href={"/recipes/?category=" + r.category}>{r.category}</a>
+            ))}
+            <a class="mobile" href="/about/">
+              About
+            </a>
+          </div>
+        </details>
+        <a class="desktop" href="/about/">
+          About
+        </a>
+        <button id="search" aria-label="Search recipes">
+          <Search />
+        </button>
+        <button id="saved" aria-label="Saved recipes">
+          <Bookmark />
+          <span>Saved</span>
+        </button>
+      </nav>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="wrap">
+      © {new Date().getFullYear()} Stirring Things Up{" "}
+      <a href="/about/">About</a>
+    </footer>
+    <dialog aria-labelledby="heading">
+      <button id="close" aria-label="Close">
+        <X />
+      </button>
+      <h2 id="heading"></h2>
+      <input
+        type="search"
+        aria-label="Search recipes"
+        placeholder="Search by dish or ingredient…"
+      />
+      {recipes.map((r) => (
+        <a
+          data-result={r.slug}
+          data-text={[r.title, r.category, ...r.ingredients]
+            .join(" ")
+            .toLowerCase()}
+          href={"/recipes/" + r.slug + "/"}
+        >
+          <img src={"/" + r.slug + ".webp"} alt="" width="78" height="62" />
+          {r.title}
+        </a>
+      ))}
+      <p id="empty"></p>
+    </dialog>
+    <script>
+      const menu = document.querySelector("details")!;
+      document.addEventListener("click", (e) => {
+        if (!menu.contains(e.target as Node)) menu.open = false;
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") menu.open = false;
+      });
+      const dialog = document.querySelector("dialog")!;
+      const input = dialog.querySelector("input")!;
+      const saved = new Set<string>();
+      try {
+        for (const slug of JSON.parse(localStorage.getItem("saved") || "[]"))
+          saved.add(slug);
+      } catch {}
+      const buttons =
+        document.querySelectorAll<HTMLButtonElement>("[data-save]");
+      function update() {
+        buttons.forEach((b) =>
+          b.setAttribute("aria-pressed", String(saved.has(b.dataset.save!))),
+        );
+      }
+      update();
+      buttons.forEach(
+        (b) =>
+          (b.onclick = () => {
+            const slug = b.dataset.save!;
+            if (saved.has(slug)) saved.delete(slug);
+            else saved.add(slug);
+            update();
+            try {
+              localStorage.setItem("saved", JSON.stringify([...saved]));
+            } catch {}
+          }),
+      );
+      function filter() {
+        let count = 0;
+        dialog.querySelectorAll<HTMLElement>("[data-result]").forEach((a) => {
+          a.hidden = input.hidden
+            ? !saved.has(a.dataset.result!)
+            : !a.dataset.text!.includes(input.value.trim().toLowerCase());
+          if (!a.hidden) count++;
+        });
+        document.querySelector("#empty")!.textContent = count
+          ? ""
+          : input.hidden
+            ? "Tap the bookmark on a recipe to save it here."
+            : "No recipes found. Try another ingredient.";
+      }
+      function openList(savedOnly: boolean) {
+        input.hidden = savedOnly;
+        input.value = "";
+        document.querySelector("#heading")!.textContent = savedOnly
+          ? "Saved recipes"
+          : "Search recipes";
+        filter();
+        dialog.showModal();
+        if (!savedOnly) input.focus();
+      }
+      input.oninput = filter;
+      document
+        .querySelector("#search")!
+        .addEventListener("click", () => openList(false));
+      document
+        .querySelector("#saved")!
+        .addEventListener("click", () => openList(true));
+      document
+        .querySelector("#close")!
+        .addEventListener("click", () => dialog.close());
+      dialog.onclick = (e) => {
+        if (e.target === dialog && !dialog.matches(":hover")) dialog.close();
+      };
+    </script>
+  </body>
+</html>

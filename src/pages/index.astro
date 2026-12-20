@@ -1,0 +1,18 @@
+---
+import Layout from "../Layout.astro";
+import Grid from "../Grid.astro";
+import Hero from "../Hero.astro";
+import { recipes } from "../recipes";
+import { ArrowRight } from "lucide-astro";
+---
+
+<Layout>
+  <Hero recipe={recipes[0]} featured />
+  <div class="row">
+    <h2>Latest recipes</h2>
+    <a href="/recipes/">
+      View all recipes <ArrowRight size={19} />
+    </a>
+  </div>
+  <Grid latest />
+</Layout>
