@@ -1,0 +1,25 @@
+{
+  "title":"Vie privée",
+  "country":"Belgique",
+  "controller":"Responsable du traitement",
+  "date":"Mise à jour",
+  "intro":"La lecture, la recherche et l’impression des recettes sont libres, sans compte. Les notes, commentaires et favoris sont facultatifs. Nous n’utilisons aucun traceur publicitaire ou de mesure d’audience.",
+  "rating":"J’accepte l’enregistrement de ma note, son inclusion dans le score public et la conservation dans ce navigateur d’une clé pour la modifier ou la supprimer.",
+  "comment":"J’accepte la modération et la publication de mon commentaire et de mon éventuel pseudo dans toutes les langues, ainsi que la conservation d’une clé de suppression dans ce navigateur. Je peux retirer mon accord à tout moment.",
+  "accept":"Enregistrer la note",
+  "cancel":"Annuler",
+  "removeVote":"Supprimer ma note",
+  "removeComment":"Supprimer mon commentaire",
+  "removed":"Suppression effectuée.",
+  "failed":"Suppression impossible. Réessayez ou écrivez-nous.",
+  "storage":"Autorisez le stockage dans le navigateur pour conserver la clé de suppression.",
+  "objection":"Votre droit d’opposition",
+  "object":"Vous pouvez à tout moment vous opposer aux traitements fondés sur nos intérêts légitimes pour des raisons tenant à votre situation. Écrivez-nous. Nous cesserons le traitement sauf motifs impérieux prépondérants ou nécessité de défendre des droits en justice.",
+  "sections":[
+    ["Consultation et favoris","Nos intérêts légitimes (RGPD, art. 6, § 1, f) sont la fiabilité du site et la prévention des abus. Vercel héberge le site et traite les adresses IP, les données du navigateur, les heures et les URL demandées. Les journaux suivent ses règles de sécurité et de conservation. Pour limiter les envois, nous utilisons une empreinte à clé de l’IP valable 10 minutes, effacée au prochain nettoyage toutes les 10 minutes. La base de recettes ne conserve aucune IP brute.","La recherche est locale. À votre demande, le navigateur conserve les identifiants des favoris jusqu’au retrait du favori ou à l’effacement des données du site. Le partage transmet les détails de la recette au service choisi, selon ses propres règles."],
+    ["Notes et commentaires","Avec votre accord (art. 6, § 1, a), nous conservons la recette, l’heure, la version du consentement et l’empreinte d’une clé aléatoire du navigateur avec votre contribution. Votre note compte dans la moyenne et le total publics. Après examen, le texte, le pseudo facultatif, la date et la langue de la page peuvent être publiés dans toutes les versions. Toute personne peut copier ces commentaires. Évitez les informations sensibles ou concernant autrui.","Le nettoyage quotidien supprime les commentaires en attente après 30 jours et les commentaires publiés 730 jours après leur envoi. Les notes expirent 730 jours après le dernier vote. Les clés locales sont effacées à la suppression ou lors d’une visite après expiration. Retirez votre accord à tout moment via les boutons de suppression de la recette dans ce navigateur ou par courriel. Le retrait ne change pas la licéité des traitements antérieurs. Effacer le navigateur seul laisse les données sur le serveur et peut empêcher de retrouver votre vote."],
+    ["Destinataires et transferts","Supabase conserve les contributions à Francfort. Vercel, Supabase et leurs sous-traitants peuvent traiter des données hors de l’Espace économique européen, y compris aux États-Unis. Selon le pays, les garanties comprennent des décisions d’adéquation de l’UE ou des clauses contractuelles types. Demandez-nous des précisions ou une copie par courriel. Les journaux et sauvegardes peuvent subsister jusqu’à la fin des cycles de conservation des prestataires."],
+    ["Demandes et réclamations","Écrivez à l’adresse ci-dessus en indiquant le lien de la recette et la date approximative. Selon le cas, demandez accès, rectification, effacement, limitation ou portabilité. Une vérification minimale peut être nécessaire. Nous répondons par obligation légale (art. 6, § 1, c) et conservons les échanges le temps nécessaire au traitement et à sa justification. Aucune décision automatisée ne produit d’effet juridique ou similaire important.","Vous pouvez saisir l’Autorité de protection des données belge ou celle de votre résidence, de votre lieu de travail ou du lieu de l’infraction présumée."]
+  ],
+  "authority":"Autorité de protection des données"
+}

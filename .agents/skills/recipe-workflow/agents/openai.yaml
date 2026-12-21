@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recipe Workflow"
+  short_description: "Draft in English, review, then translate recipes"
+  default_prompt: "Use $recipe-workflow to prepare an English recipe for manual review."

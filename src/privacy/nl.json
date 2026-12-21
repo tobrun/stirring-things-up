@@ -1,0 +1,25 @@
+{
+  "title":"Privacyverklaring",
+  "country":"België",
+  "controller":"Verwerkingsverantwoordelijke",
+  "date":"Laatst bijgewerkt",
+  "intro":"Je kunt zonder account recepten lezen, zoeken en afdrukken. Beoordelen, reageren en bewaren zijn vrijwillig. We gebruiken geen trackers voor advertenties of statistieken.",
+  "rating":"Ik geef toestemming om mijn beoordeling op te slaan, mee te tellen in de openbare score en in deze browser een sleutel te bewaren om mijn stem te wijzigen of te verwijderen.",
+  "comment":"Ik geef toestemming om mijn reactie en eventuele naam te controleren en in alle talen te publiceren en een verwijdersleutel in deze browser te bewaren. Ik kan mijn toestemming altijd intrekken.",
+  "accept":"Beoordeling opslaan",
+  "cancel":"Annuleren",
+  "removeVote":"Mijn beoordeling verwijderen",
+  "removeComment":"Mijn reactie verwijderen",
+  "removed":"Verwijderd.",
+  "failed":"Verwijderen mislukt. Probeer het opnieuw of mail ons.",
+  "storage":"Sta browseropslag toe om de verwijdersleutel te bewaren.",
+  "objection":"Je recht van bezwaar",
+  "object":"Je kunt om redenen die met je situatie te maken hebben altijd bezwaar maken tegen verwerking op grond van gerechtvaardigde belangen. Mail ons. We stoppen dan tenzij dwingende gronden of rechtsvorderingen de verwerking rechtvaardigen.",
+  "sections":[
+    ["Recepten bekijken en bewaren","Onze gerechtvaardigde belangen (AVG art. 6 lid 1 f) zijn een betrouwbare website en het voorkomen van misbruik. Vercel host de site en verwerkt IP-adressen, browsergegevens, tijdstippen en URL’s. Voor logboeken gelden de beveiligings- en bewaartermijnen van de aanbieder. Voor inzendlimieten gebruiken we een hash met een geheime sleutel van het IP-adres die 10 minuten geldig is en bij de volgende opruimronde wordt gewist (elke 10 minuten). De receptendatabase bevat geen ruwe IP-adressen.","Zoeken gebeurt op je apparaat. Als je een recept bewaart, blijft het receptnummer lokaal in je browser tot je het verwijdert of de sitegegevens wist. Bij delen ontvangt de gekozen dienst receptgegevens volgens de eigen privacyregels."],
+    ["Beoordelingen en reacties","Met je toestemming (art. 6 lid 1 a) bewaren we bij je bijdrage het recept, het tijdstip, de toestemmingsversie en een hash van een willekeurige browsersleutel. Je stem telt mee in het openbare gemiddelde en aantal. Na controle kunnen we de tekst, eventuele naam, datum en paginataal bij elke vertaling publiceren. Iedereen kan reacties kopiëren. Deel geen gevoelige gegevens of informatie over anderen.","Dagelijks wissen we niet-goedgekeurde reacties na 30 dagen en gepubliceerde reacties 730 dagen na inzending. Stemmen vervallen 730 dagen na de laatste beoordeling. Browsersleutels verdwijnen bij verwijdering of een bezoek na afloop. Je kunt je toestemming altijd intrekken via de verwijderknoppen bij het recept in deze browser of per e-mail. Eerdere rechtmatige verwerking blijft geldig. Alleen browsergegevens wissen laat gegevens op de server staan en kan herkenning van je stem onmogelijk maken."],
+    ["Waar je gegevens terechtkomen","Supabase bewaart bijdragen in Frankfurt. Vercel, Supabase en hun verwerkers kunnen gegevens verwerken buiten de Europese Economische Ruimte, ook in de VS. Afhankelijk van de bestemming gelden EU-adequaatheidsbesluiten of standaardcontractbepalingen. Mail ons voor informatie of een kopie. Logboeken en back-ups kunnen blijven bestaan tot de bewaartermijn van de aanbieder verstrijkt."],
+    ["Verzoeken en klachten","Mail het bovenstaande adres met de receptlink en geschatte datum. Waar van toepassing kun je inzage, correctie, verwijdering, beperking of overdraagbaarheid vragen. We kunnen om minimale verificatie vragen. We behandelen verzoeken uit wettelijke verplichting (art. 6 lid 1 c) en bewaren correspondentie zolang nodig voor afhandeling en verantwoording. Er zijn geen geautomatiseerde beslissingen met juridische of vergelijkbare belangrijke gevolgen.","Je kunt een klacht indienen bij de Belgische Gegevensbeschermingsautoriteit of de toezichthouder waar je woont, werkt of de vermeende inbreuk plaatsvond."]
+  ],
+  "authority":"Gegevensbeschermingsautoriteit"
+}

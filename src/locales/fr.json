@@ -1,5 +1,32 @@
 {
   "ui": {
+    "comments": {
+      "title": "Commentaires",
+      "prompt": "Comment ça s’est passé en cuisine ?",
+      "name": "Pseudo (facultatif)",
+      "body": "Commentaire",
+      "review": "Les commentaires sont publiés après vérification.",
+      "send": "Envoyer le commentaire",
+      "sent": "Merci ! Votre commentaire est en attente de vérification.",
+      "required": "Écrivez un commentaire.",
+      "error": "Envoi impossible. Veuillez réessayer.",
+      "limit": "Attendez 10 minutes avant de commenter à nouveau.",
+      "anonymous": "Anonyme",
+      "more": "Commentaires précédents",
+      "loadError": "Impossible de charger les commentaires. Réessayez."
+    },
+    "ratings": {
+      "prompt": "Vous avez fait cette recette ?",
+      "rate": "Notez cette recette",
+      "first": "Donnez la première note à cette recette",
+      "yours": "Votre note",
+      "saved": "Note enregistrée",
+      "error": "Impossible d’enregistrer votre note. Réessayez.",
+      "limit": "Trop de votes. Réessayez dans 10 minutes.",
+      "storage": "Autorisez le stockage dans votre navigateur pour voter.",
+      "one": "note",
+      "many": "notes"
+    },
     "language": "Langue",
     "recipes": "Recettes",
     "all": "Toutes",

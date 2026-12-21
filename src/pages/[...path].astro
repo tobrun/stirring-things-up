@@ -1,23 +1,27 @@
 ---
 import { locales, prefix } from "../i18n";
-import { recipes } from "../recipes";
+import { catalog } from "../catalog";
 import Home from "../views/Home.astro";
 import Index from "../views/Index.astro";
 import Recipe from "../views/Recipe.astro";
+import Privacy from "../views/Privacy.astro";
 import About from "../views/About.astro";
 
 export function getStaticPaths() {
   return locales.flatMap((lang) =>
-    ["", "recipes", "about", ...recipes.map((r) => "recipes/" + r.slug)].map(
-      (route) => ({
-        params: {
-          path:
-            [prefix(lang).slice(1), route].filter(Boolean).join("/") ||
-            undefined,
-        },
-        props: { route },
-      }),
-    ),
+    [
+      "",
+      "recipes",
+      "about",
+      "privacy",
+      ...catalog(lang).map((r) => "recipes/" + r.slug),
+    ].map((route) => ({
+      params: {
+        path:
+          [prefix(lang).slice(1), route].filter(Boolean).join("/") || undefined,
+      },
+      props: { route },
+    })),
   );
 }
 const { route } = Astro.props;
@@ -28,7 +32,7 @@ const Page =
       ? Index
       : route === "about"
         ? About
-        : Recipe;
+        : route === "privacy" ? Privacy : Recipe;
 ---
 
 <Page slug={route.split("/")[1]} />

@@ -1,5 +1,32 @@
 {
   "ui": {
+    "comments": {
+      "title": "Comments",
+      "prompt": "How did it turn out?",
+      "name": "Display name (optional)",
+      "body": "Comment",
+      "review": "Comments appear after review.",
+      "send": "Submit comment",
+      "sent": "Thanks! Your comment is awaiting review.",
+      "required": "Please enter a comment.",
+      "error": "Couldn’t send your comment. Please try again.",
+      "limit": "Please wait 10 minutes before commenting again.",
+      "anonymous": "Anonymous",
+      "more": "Older comments",
+      "loadError": "Couldn’t load comments. Try again."
+    },
+    "ratings": {
+      "prompt": "Made this recipe?",
+      "rate": "Rate this recipe",
+      "first": "Be the first to rate this recipe",
+      "yours": "Your rating",
+      "saved": "Rating saved",
+      "error": "Couldn’t save your rating. Try again.",
+      "limit": "Too many votes. Try again in 10 minutes.",
+      "storage": "Allow browser storage to rate this recipe.",
+      "one": "rating",
+      "many": "ratings"
+    },
     "language": "Language",
     "recipes": "Recipes",
     "all": "All",

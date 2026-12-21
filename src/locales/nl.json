@@ -1,5 +1,32 @@
 {
   "ui": {
+    "comments": {
+      "title": "Reacties",
+      "prompt": "Hoe is het gelukt?",
+      "name": "Naam (optioneel)",
+      "body": "Reactie",
+      "review": "Reacties verschijnen na goedkeuring.",
+      "send": "Reactie versturen",
+      "sent": "Bedankt! Je reactie wacht op goedkeuring.",
+      "required": "Schrijf een reactie.",
+      "error": "Versturen mislukt. Probeer het opnieuw.",
+      "limit": "Wacht 10 minuten voordat je weer reageert.",
+      "anonymous": "Anoniem",
+      "more": "Oudere reacties",
+      "loadError": "Laden van reacties mislukt. Probeer het opnieuw."
+    },
+    "ratings": {
+      "prompt": "Heb je dit recept gemaakt?",
+      "rate": "Beoordeel dit recept",
+      "first": "Beoordeel als eerste dit recept",
+      "yours": "Jouw beoordeling",
+      "saved": "Beoordeling opgeslagen",
+      "error": "Opslaan mislukt. Probeer het opnieuw.",
+      "limit": "Te veel stemmen. Probeer het over 10 minuten opnieuw.",
+      "storage": "Sta browseropslag toe om te stemmen.",
+      "one": "beoordeling",
+      "many": "beoordelingen"
+    },
     "language": "Taal",
     "recipes": "Recepten",
     "all": "Alle",

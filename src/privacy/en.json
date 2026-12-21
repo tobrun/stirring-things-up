@@ -1,0 +1,25 @@
+{
+  "title":"Privacy notice",
+  "country":"Belgium",
+  "controller":"Data controller",
+  "date":"Last updated",
+  "intro":"You can read, search and print recipes without an account. Rating, commenting and bookmarking are optional. We use no advertising or analytics trackers.",
+  "rating":"I agree to save my rating, include it in the public score and store a key in this browser to change or remove it.",
+  "comment":"I agree that the site may review and publish my comment and optional name on all language versions and save a removal key in this browser. I can withdraw at any time.",
+  "accept":"Save rating",
+  "cancel":"Cancel",
+  "removeVote":"Remove my rating",
+  "removeComment":"Remove my comment",
+  "removed":"Removed.",
+  "failed":"Couldn’t remove it. Please try again or email us.",
+  "storage":"Allow browser storage to keep your removal key.",
+  "objection":"Your right to object",
+  "object":"You can object at any time, for reasons related to your circumstances, to processing based on legitimate interests. Email us and we will stop unless overriding grounds or legal claims justify continuing.",
+  "sections":[
+    ["Visiting and saving recipes","Our legitimate interests (GDPR Art. 6(1)(f)) are serving recipes reliably and preventing abuse. Vercel hosts the site and processes IP addresses, browser details, request times and URLs. Operational logs follow the provider’s security and retention settings. For submission limits we use a keyed hash of the IP, valid for 10 minutes and cleared at the next 10-minute cleanup. We do not store raw IPs in the recipe database.","Search runs on your device. When you request a bookmark we keep recipe identifiers in local storage until you unsave them or clear site data. Sharing sends the chosen recipe details to the service you open, under its own privacy rules."],
+    ["Your ratings and comments","With your consent (Art. 6(1)(a)), we store the recipe, time, consent version and a hash of a random browser key with your contribution. A rating affects the public average and count. We review comments and may publish the text, optional name, date and page language on every translation. Anyone can copy public comments. Please avoid sensitive details and information about others.","Daily cleanup removes pending comments after 30 days and published comments after 730 days from submission. Ratings expire 730 days after the last vote. Browser keys are cleared on removal or on a visit after expiry. Use the removal buttons on the recipe in this browser or email us to withdraw at any time. Withdrawal does not affect earlier lawful processing. Clearing browser data alone leaves server records in place and may prevent us from matching a vote."],
+    ["Where data goes","Supabase stores contributions in Frankfurt. Vercel, Supabase and their processors may process data outside the European Economic Area, including in the US. Depending on the destination, safeguards include EU adequacy decisions or standard contractual clauses. Email us for details or copies. Provider logs and backups may persist until their retention cycles expire."],
+    ["Requests and complaints","Email the address above with the recipe link and approximate date. Where applicable, you can request access, correction, erasure, restriction or a portable copy. We may ask for minimal verification. We handle requests to meet our legal obligations (Art. 6(1)(c)) and keep correspondence only as needed to resolve and document them. We do not make automated decisions with legal or similarly significant effects.","You may complain to the Belgian Data Protection Authority or the authority where you live, work or believe a violation occurred."]
+  ],
+  "authority":"Belgian Data Protection Authority"
+}

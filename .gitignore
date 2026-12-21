@@ -4,3 +4,8 @@ dist/
 .vercel/
 .env*
 .vercel
+
+# Local English recipe drafts and photos
+/src/drafts/
+
+.DS_Store

@@ -2,6 +2,8 @@
 import { localize } from "../i18n";
 const { recipes, t } = localize(Astro.url.pathname);
 import Layout from "../Layout.astro";
+import Comments from "../Comments.astro";
+import Rating from "../Rating.astro";
 import Hero from "../Hero.astro";
 const recipe = recipes.find((r) => r.slug === Astro.props.slug)!;
 ---
@@ -35,6 +37,7 @@ const recipe = recipes.find((r) => r.slug === Astro.props.slug)!;
       </ol>
     </div>
   </section>
+  {!recipe.draft && <Rating slug={recipe.slug} prompt />}
   {(recipe.storage || recipe.nutrition) && (
     <aside class="notes">
       {recipe.storage && (
@@ -51,6 +54,7 @@ const recipe = recipes.find((r) => r.slug === Astro.props.slug)!;
       )}
     </aside>
   )}
+  {!recipe.draft && <Comments slug={recipe.slug} />}
 </Layout>
 
 <style>

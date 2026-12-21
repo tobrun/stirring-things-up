@@ -9,6 +9,7 @@ import {
   Printer,
   Share2,
 } from "lucide-astro";
+import Rating from "./Rating.astro";
 import Share from "./Share.astro";
 const { recipe: r, featured = false } = Astro.props;
 const link = base + "/recipes/" + r.slug + "/";
@@ -16,8 +17,11 @@ const link = base + "/recipes/" + r.slug + "/";
 
 <section class="hero">
   <div>
-    <small class="tag">{featured ? t.featured : r.category}</small>
+    <small class="tag">
+      {r.draft ? "English draft" : featured ? t.featured : r.category}
+    </small>
     <h1>{r.title}</h1>
+    {!featured && !r.draft && <Rating slug={r.slug} />}
     <p>{r.intro}</p>
     <div class="meta">
       <Clock size={19} />
@@ -33,15 +37,17 @@ const link = base + "/recipes/" + r.slug + "/";
       <button data-save={r.slug} aria-label={t.save + " · " + r.title}>
         <Bookmark size={21} />
       </button>
-      <button
-        id="share"
-        aria-haspopup="dialog"
-        aria-controls="share-dialog"
-        aria-label={t.share}
-        title={t.share}
-      >
-        <Share2 size={21} />
-      </button>
+      {!r.draft && (
+        <button
+          id="share"
+          aria-haspopup="dialog"
+          aria-controls="share-dialog"
+          aria-label={t.share}
+          title={t.share}
+        >
+          <Share2 size={21} />
+        </button>
+      )}
       {!featured && (
         <button aria-label={t.print} onclick="window.print()">
           <Printer />
@@ -50,7 +56,7 @@ const link = base + "/recipes/" + r.slug + "/";
     </div>
   </div>
   <a href={featured ? link : "#ingredients"}>
-    <img src={"/" + r.slug + ".webp"} alt={r.title} fetchpriority="high" />
+    <img src={r.photo} alt={r.title} fetchpriority="high" />
   </a>
 </section>
-<Share recipe={r} />
+{!r.draft && <Share recipe={r} />}

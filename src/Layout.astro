@@ -1,8 +1,9 @@
 ---
 import { localize, languages, locales, prefix } from "./i18n";
-const { lang, base, page, recipes, categories, t } = localize(
-  Astro.url.pathname,
-);
+import { notices } from "./privacy";
+import { structuredData } from "./schema";
+const context = localize(Astro.url.pathname);
+const { lang, base, page, recipes, categories, t } = context;
 import "@fontsource-variable/newsreader";
 import "@fontsource-variable/dm-sans";
 import "./style.css";
@@ -12,7 +13,12 @@ const {
   image = recipes[0].slug,
   description = t.description,
 } = Astro.props;
+const isDraft = recipes.some(
+  (r) => r.draft && page === "/recipes/" + r.slug + "/",
+);
+const available = isDraft ? (["en"] as const) : locales;
 const canonical = new URL(base + page, Astro.site);
+const schema = structuredData(context, canonical);
 const preview = new URL("/social/" + image + ".jpg", Astro.site);
 ---
 
@@ -21,10 +27,13 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {schema && <script is:inline id="schema" type="application/ld+json"
+      set:html={JSON.stringify(schema).replaceAll("<", "\\u003c")} />}
     <title>{title ? title+' | ' : ''}Stirring Things Up</title>
     <meta name="description" content={description} />
+    {isDraft && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
-    {locales.map((code) => (
+    {available.map((code) => (
       <link
         rel="alternate"
         hreflang={code}
@@ -84,23 +93,25 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
           <Bookmark />
           <span>{t.saved}</span>
         </button>
-        <details class="language">
-          <summary aria-label={t.language + " · " + languages[lang]}>
-            {lang.toUpperCase()} <ChevronDown size={15} />
-          </summary>
-          <div class="dropdown">
-            {locales.map((code) => (
-              <a
-                lang={code}
-                hreflang={code}
-                aria-current={lang === code ? "page" : undefined}
-                href={prefix(code) + page}
-              >
-                {languages[code]}
-              </a>
-            ))}
-          </div>
-        </details>
+        {!isDraft && (
+          <details class="language">
+            <summary aria-label={t.language + " · " + languages[lang]}>
+              {lang.toUpperCase()} <ChevronDown size={15} />
+            </summary>
+            <div class="dropdown">
+              {available.map((code) => (
+                <a
+                  lang={code}
+                  hreflang={code}
+                  aria-current={lang === code ? "page" : undefined}
+                  href={prefix(code) + page}
+                >
+                  {languages[code]}
+                </a>
+              ))}
+            </div>
+          </details>
+        )}
       </nav>
     </header>
     <main class="wrap">
@@ -109,6 +120,7 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
     <footer class="wrap">
       © {new Date().getFullYear()} Stirring Things Up{" "}
       <a href={base + "/about/"}>{t.about}</a>
+      <a href={base + "/privacy/"}>{notices[lang].title}</a>
     </footer>
     <dialog
       id="library"
@@ -131,7 +143,7 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
             .toLowerCase()}
           href={base + "/recipes/" + r.slug + "/"}
         >
-          <img src={"/" + r.slug + ".webp"} alt="" width="78" height="62" />
+          <img src={r.photo} alt="" width="78" height="62" />
           {r.title}
         </a>
       ))}
@@ -172,7 +184,8 @@ const preview = new URL("/social/" + image + ".jpg", Astro.site);
             else saved.add(slug);
             update();
             try {
-              localStorage.setItem("saved", JSON.stringify([...saved]));
+              if (saved.size) localStorage.setItem("saved", JSON.stringify([...saved]));
+              else localStorage.removeItem("saved");
             } catch {}
           }),
       );

@@ -1,5 +1,32 @@
 {
   "ui": {
+    "comments": {
+      "title": "Kommentare",
+      "prompt": "Wie ist es dir gelungen?",
+      "name": "Anzeigename (optional)",
+      "body": "Kommentar",
+      "review": "Kommentare erscheinen nach der Freigabe.",
+      "send": "Kommentar senden",
+      "sent": "Danke! Dein Kommentar wartet auf Freigabe.",
+      "required": "Bitte gib einen Kommentar ein.",
+      "error": "Senden fehlgeschlagen. Bitte versuche es erneut.",
+      "limit": "Bitte warte 10 Minuten, bevor du erneut kommentierst.",
+      "anonymous": "Anonym",
+      "more": "Ältere Kommentare",
+      "loadError": "Kommentare konnten nicht geladen werden. Versuche es erneut."
+    },
+    "ratings": {
+      "prompt": "Hast du das Rezept ausprobiert?",
+      "rate": "Rezept bewerten",
+      "first": "Gib die erste Bewertung ab",
+      "yours": "Deine Bewertung",
+      "saved": "Bewertung gespeichert",
+      "error": "Speichern fehlgeschlagen. Versuche es erneut.",
+      "limit": "Zu viele Stimmen. Versuche es in 10 Minuten erneut.",
+      "storage": "Erlaube die Speicherung im Browser, um abzustimmen.",
+      "one": "Bewertung",
+      "many": "Bewertungen"
+    },
     "language": "Sprache",
     "recipes": "Rezepte",
     "all": "Alle",

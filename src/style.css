@@ -265,6 +265,7 @@ article button {
   height: 40px;
 }
 footer {
+  flex-wrap: wrap;
   padding: 28px 0;
   font-size: 14px;
 }

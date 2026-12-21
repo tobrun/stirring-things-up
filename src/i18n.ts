@@ -1,4 +1,4 @@
-import { recipes as originals } from "./recipes";
+import { catalog, presentation } from "./catalog";
 import en from "./locales/en.json";
 import es from "./locales/es.json";
 import fr from "./locales/fr.json";
@@ -24,7 +24,7 @@ export function localize(path: string) {
     ) ?? "en";
   const base = prefix(lang);
   const page = path.slice(base.length).replace(/\/?$/, "/");
-  const recipes = originals.map((source) => {
+  const recipes = catalog(lang).map((source) => {
     const key = source.slug as keyof typeof es.recipes;
     const translation = lang === "en" ? source : messages[lang].recipes[key];
     if (
@@ -34,7 +34,12 @@ export function localize(path: string) {
     ) {
       throw new Error(`Incomplete ${lang} recipe: ${key}`);
     }
-    return { ...source, ...translation, kind: source.category };
+    return {
+      ...source,
+      ...translation,
+      ...presentation(source.slug, lang),
+      kind: source.category,
+    };
   });
   const categories = Array.from(
     new Map(recipes.map((r) => [r.kind, r.category] as const)),

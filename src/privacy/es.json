@@ -1,0 +1,25 @@
+{
+  "title":"Aviso de privacidad",
+  "country":"Bélgica",
+  "controller":"Responsable del tratamiento",
+  "date":"Última actualización",
+  "intro":"Puedes leer, buscar e imprimir recetas sin cuenta. Valorar, comentar y guardar favoritos es opcional. No usamos rastreadores publicitarios ni de analítica.",
+  "rating":"Acepto guardar mi valoración, incluirla en la puntuación pública y conservar en este navegador una clave para cambiarla o eliminarla.",
+  "comment":"Acepto la revisión y publicación de mi comentario y nombre opcional en todos los idiomas y guardar una clave de eliminación en este navegador. Puedo retirar mi consentimiento en cualquier momento.",
+  "accept":"Guardar valoración",
+  "cancel":"Cancelar",
+  "removeVote":"Eliminar mi valoración",
+  "removeComment":"Eliminar mi comentario",
+  "removed":"Se ha eliminado.",
+  "failed":"No se pudo eliminar. Inténtalo de nuevo o escríbenos.",
+  "storage":"Permite el almacenamiento en tu navegador para guardar la clave de eliminación.",
+  "objection":"Tu derecho de oposición",
+  "object":"Puedes oponerte en cualquier momento, por motivos relacionados con tu situación, al tratamiento basado en intereses legítimos. Escríbenos y lo interrumpiremos salvo que existan motivos legítimos imperiosos que prevalezcan o sea necesario para defender reclamaciones.",
+  "sections":[
+    ["Visitas y favoritos","Nuestros intereses legítimos (RGPD, art. 6.1.f) son ofrecer un sitio fiable y prevenir abusos. Vercel aloja el sitio y trata direcciones IP, datos del navegador, horas y URL solicitadas. Los registros siguen sus políticas de seguridad y conservación. Para limitar envíos usamos una huella con clave de la IP, válida 10 minutos y eliminada en la siguiente limpieza cada 10 minutos. No guardamos la IP original en la base de recetas.","Las búsquedas son locales. Si guardas favoritos, sus identificadores permanecen en el navegador hasta que los elimines o borres los datos del sitio. Al compartir, el servicio elegido recibe datos de la receta según sus propias normas."],
+    ["Valoraciones y comentarios","Con tu consentimiento (art. 6.1.a) guardamos la receta, la hora, la versión del consentimiento y la huella de una clave aleatoria del navegador junto con tu aportación. Las valoraciones se suman a la media y el recuento públicos. Tras revisarlos, podemos publicar el comentario, nombre opcional, fecha e idioma de la página en todas las versiones. Cualquiera puede copiarlos. Evita datos sensibles o de terceros.","La limpieza diaria borra comentarios pendientes tras 30 días y publicados 730 días después del envío. Las valoraciones caducan 730 días después del último voto. Las claves locales se borran al eliminar la aportación o al visitar el sitio tras caducar. Puedes retirar tu consentimiento en cualquier momento con los botones de eliminación de la receta en este navegador o por correo. El tratamiento lícito anterior sigue siendo válido. Borrar solo los datos del navegador deja los registros en el servidor y puede impedir identificar tu voto."],
+    ["Destinatarios y transferencias","Supabase almacena las aportaciones en Fráncfort. Vercel, Supabase y sus encargados pueden tratar datos fuera del Espacio Económico Europeo, incluso en EE. UU. Según el destino, las garantías incluyen decisiones de adecuación de la UE o cláusulas contractuales tipo. Escríbenos para pedir detalles o copias. Los registros y copias de seguridad pueden conservarse hasta el fin del ciclo del proveedor."],
+    ["Solicitudes y reclamaciones","Escríbenos a la dirección anterior con el enlace y la fecha aproximada. Cuando corresponda puedes solicitar acceso, rectificación, supresión, limitación o portabilidad. Podemos pedir una verificación mínima. Atendemos solicitudes por obligación legal (art. 6.1.c) y conservamos la correspondencia el tiempo necesario para resolverlas y documentarlas. No hay decisiones automatizadas con efectos jurídicos o similares significativos.","Puedes reclamar ante la autoridad belga de protección de datos o la del lugar donde vives, trabajas o se produjo la supuesta infracción."]
+  ],
+  "authority":"Autoridad belga de protección de datos"
+}

@@ -15,6 +15,12 @@ export const recipes = [
       "Allow 30 minutes for soaking and about an hour to cook the batch. Timing and yield depend on the size of your waffle iron.",
     storage:
       "Cool the waffles completely on a wire rack. Stack them and freeze in a sealed freezer bag. Toast straight from frozen until crisp and hot through.",
+    nutrients: {
+      calories: "210 kcal",
+      proteinContent: "7 g",
+      carbohydrateContent: "30 g",
+      fatContent: "7 g",
+    },
     nutrition:
       "About 210 kcal, 7 g protein, 30 g carbs and 7 g fat per waffle, based on 30 waffles made with the optional sugar.",
     ingredients: [
@@ -84,6 +90,12 @@ export const recipes = [
       "I still make a big batch, just as she did. If I’m going to spend the better part of an hour stirring a pot, I want enough for seconds.",
     ],
     timing: "Allow an extra 30 minutes if you soak the rice.",
+    nutrients: {
+      calories: "435 kcal",
+      proteinContent: "12 g",
+      carbohydrateContent: "61 g",
+      fatContent: "16 g",
+    },
     nutrition:
       "About 435 kcal, 12 g protein, 61 g carbs and 16 g fat per serving, made with whole milk and without the brown sugar.",
     storage:

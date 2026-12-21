@@ -1,0 +1,38 @@
+---
+import Layout from "../Layout.astro";
+import { localize } from "../i18n";
+import { notices } from "../privacy";
+import { consentVersion } from "../privacy-version.mjs";
+const { lang } = localize(Astro.url.pathname);
+const t = notices[lang];
+---
+<Layout title={t.title} description={t.intro}>
+  <div class="notice">
+    <small class="tag">{t.date} · {new Date(consentVersion).toLocaleDateString(lang, { dateStyle: "long", timeZone: "UTC" })}</small>
+    <h1>{t.title}</h1>
+    <p>{t.intro}</p>
+    <address>
+      <strong>{t.controller}</strong><br/>
+      Stirring Things Up - Non Profit · {t.country}<br/>
+      <a href="mailto:info@stirringthingsup.com">info@stirringthingsup.com</a>
+    </address>
+    {t.sections.map(([title, ...paragraphs], i) => (
+      <section>
+        <h2>{title}</h2>
+        {paragraphs.map(text => <p>{text}</p>)}
+        {i === 0 && <aside><h3>{t.objection}</h3>{t.object}</aside>}
+      </section>
+    ))}
+    <a href="https://www.autoriteprotectiondonnees.be/citoyen/agir" rel="noreferrer">{t.authority}</a>
+  </div>
+</Layout>
+<style>
+  .notice { margin: 4rem auto; max-width: 720px; overflow-wrap: anywhere; }
+  h1 { font-size: clamp(42px, 6vw, 76px); }
+  h2 { font-size: clamp(30px, 3vw, 40px); margin: 2.4rem 0 1rem; }
+  h3 { margin: 0 0 8px; }
+  p { max-width: none; line-height: 1.65; margin-bottom: 1em; }
+  address { font-style: normal; border-block: 1px solid var(--line); padding: 1rem 0; }
+  aside { border-left: 3px solid var(--green); padding-left: 1.25rem; }
+  a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+</style>

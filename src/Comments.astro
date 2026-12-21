@@ -1,0 +1,74 @@
+---
+import { localize } from "./i18n";
+import { notices } from "./privacy";
+const { lang, base, t: { comments: t } } = localize(Astro.url.pathname);
+const privacy = notices[lang];
+---
+<section id="comments" hidden data-slug={Astro.props.slug} data-labels={JSON.stringify({ ...t, remove: privacy.removeComment, removed: privacy.removed, failed: privacy.failed, storage: privacy.storage })}>
+  <h2>{t.title}</h2>
+  <form>
+    <label for="comment-body">{t.body}</label>
+    <textarea id="comment-body" rows="4" required maxlength="2000" placeholder={t.prompt}></textarea>
+    <label for="comment-author">{t.name}</label>
+    <input id="comment-author" maxlength="60" autocomplete="nickname" />
+    <label class="consent">
+      <input type="checkbox" required />
+      <span>{privacy.comment}</span>
+    </label>
+    <a href={base + "/privacy/"}>{privacy.title}</a>
+    <div class="submit">
+      <button class="cta" type="submit">{t.send}</button>
+      <span>{t.review}</span>
+    </div>
+    <div role="status"></div>
+  </form>
+  <div data-receipts></div>
+  <div data-list></div>
+  <button data-more hidden>{t.more}</button>
+  <div data-error role="status"></div>
+</section>
+<template id="comment-template">
+  <div class="comment">
+    <strong dir="auto"></strong>
+    <time></time>
+    <p dir="auto"></p>
+  </div>
+</template>
+<script>
+  import { initComments } from "./comments";
+  initComments();
+</script>
+<style>
+  #comments {
+    max-width: 700px;
+    margin: 3rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid var(--line);
+  }
+  label { border: 0; padding: 0; margin: 1rem 0 0.35rem; font-weight: 550; }
+  textarea, input {
+    display: block;
+    width: 100%;
+    font: inherit;
+    color: inherit;
+    background: #fffdf7;
+    border: 1px solid #abae95;
+    border-radius: 6px;
+    padding: 10px 14px;
+    resize: vertical;
+  }
+  .consent { align-items: flex-start; font-size: 15px; font-weight: 400; }
+  .consent input { width: 20px; height: 20px; padding: 0; margin: 2px 0; }
+  a, [data-receipts] :global(button) { font-size: 15px; text-decoration: underline; color: var(--green); padding-block: 6px; }
+  input { max-width: 22rem; }
+  :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+  .submit { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 20px 0 10px; }
+  .submit span, time { color: #545449; font-size: 15px; }
+  [role=status], [data-more] { color: var(--green); font-weight: 550; }
+  [data-more] { text-decoration: underline; padding-block: 10px; }
+  button:disabled { opacity: 0.65; cursor: wait; }
+  .comment { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 24px; overflow-wrap: anywhere; }
+  time { margin-left: 12px; }
+  .comment p { max-width: none; white-space: pre-wrap; margin: 6px 0 0; color: var(--ink); }
+  @media print { #comments { display: none; } }
+</style>

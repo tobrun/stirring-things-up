@@ -1,0 +1,25 @@
+{
+  "title":"Datenschutz",
+  "country":"Belgien",
+  "controller":"Verantwortlicher",
+  "date":"Stand",
+  "intro":"Du kannst Rezepte ohne Konto lesen, suchen und drucken. Bewertungen, Kommentare und Lesezeichen sind freiwillig. Wir verwenden keine Werbe- oder Analyse-Tracker.",
+  "rating":"Ich willige ein, dass meine Bewertung gespeichert und öffentlich mitgezählt wird. Ein Schlüssel zum Ändern und Löschen bleibt in diesem Browser.",
+  "comment":"Ich willige in die Prüfung und Veröffentlichung meines Kommentars und optionalen Namens in allen Sprachen sowie in die Speicherung eines Löschschlüssels in diesem Browser ein. Ich kann jederzeit widerrufen.",
+  "accept":"Bewertung speichern",
+  "cancel":"Abbrechen",
+  "removeVote":"Meine Bewertung löschen",
+  "removeComment":"Meinen Kommentar löschen",
+  "removed":"Gelöscht.",
+  "failed":"Löschen fehlgeschlagen. Versuche es erneut oder schreibe uns.",
+  "storage":"Erlaube die Speicherung des Löschschlüssels im Browser.",
+  "objection":"Dein Widerspruchsrecht",
+  "object":"Du kannst der Verarbeitung aufgrund berechtigter Interessen jederzeit aus Gründen deiner besonderen Situation widersprechen. Schreibe uns. Wir beenden die Verarbeitung, sofern keine zwingenden überwiegenden Gründe oder Rechtsansprüche entgegenstehen.",
+  "sections":[
+    ["Besuche und Lesezeichen","Unsere berechtigten Interessen (Art. 6 Abs. 1 f DSGVO) sind der zuverlässige Betrieb und die Missbrauchsabwehr. Vercel hostet die Seite und verarbeitet IP-Adressen, Browserdaten, Abrufzeiten und URLs. Für Protokolle gelten die Sicherheits- und Speicherfristen des Anbieters. Zur Begrenzung von Einsendungen verwenden wir einen schlüsselbasierten Hash der IP, der 10 Minuten gilt und beim nächsten zehnminütigen Bereinigungslauf gelöscht wird. Die Rezeptdatenbank speichert keine IP im Klartext.","Die Suche läuft lokal. Wenn du Lesezeichen setzt, bleiben die Rezeptkennungen im Browser, bis du die Lesezeichen oder die Websitedaten löschst. Beim Teilen erhält der gewählte Dienst Rezeptdaten nach seinen eigenen Datenschutzregeln."],
+    ["Bewertungen und Kommentare","Mit deiner Einwilligung (Art. 6 Abs. 1 a DSGVO) speichern wir zum Beitrag Rezept, Zeitpunkt, Einwilligungsversion und den Hash eines zufälligen Browserschlüssels. Deine Bewertung fließt in den öffentlichen Durchschnitt und die Anzahl ein. Nach Prüfung können Kommentar, optionaler Name, Datum und Seitensprache in allen Sprachversionen erscheinen. Jeder kann sie kopieren. Vermeide sensible Daten und Angaben über andere.","Die tägliche Bereinigung löscht ungeprüfte Kommentare nach 30 Tagen und veröffentlichte Kommentare 730 Tage nach Eingang. Bewertungen verfallen 730 Tage nach der letzten Stimmabgabe. Lokale Schlüssel verschwinden beim Löschen oder bei einem Besuch nach Ablauf. Widerrufe jederzeit über die Löschschaltflächen am Rezept in diesem Browser oder per E-Mail. Die frühere rechtmäßige Verarbeitung bleibt unberührt. Allein das Löschen der Browserdaten lässt Serverdaten bestehen und kann eine Zuordnung deiner Stimme verhindern."],
+    ["Empfänger und Übermittlungen","Supabase speichert Beiträge in Frankfurt. Vercel, Supabase und ihre Auftragsverarbeiter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, auch in den USA. Je nach Ziel gelten Angemessenheitsbeschlüsse der EU oder Standardvertragsklauseln. Details und Kopien erhältst du per E-Mail. Protokolle und Sicherungen können bis zum Ende der Speicherfristen der Anbieter bestehen bleiben."],
+    ["Anfragen und Beschwerden","Schreibe an die obige Adresse mit Rezeptlink und ungefährem Datum. Je nach Fall kannst du Auskunft, Berichtigung, Löschung, Einschränkung oder Datenübertragbarkeit verlangen. Wir können eine minimale Bestätigung anfordern. Wir bearbeiten Anfragen aufgrund gesetzlicher Pflichten (Art. 6 Abs. 1 c DSGVO) und speichern Korrespondenz nur so lange, wie Bearbeitung und Nachweis es erfordern. Es gibt keine automatisierten Entscheidungen mit rechtlichen oder ähnlich erheblichen Folgen.","Beschwerden sind bei der belgischen Datenschutzbehörde oder der Aufsicht am Wohnort, Arbeitsort oder Ort des vermuteten Verstoßes möglich."]
+  ],
+  "authority":"Belgische Datenschutzbehörde"
+}

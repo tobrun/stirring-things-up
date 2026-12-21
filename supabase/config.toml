@@ -1,0 +1,22 @@
+project_id = "stirring-things-up"
+
+# Only Postgres is needed. Keep local ports separate from other Supabase projects.
+[db]
+port = 56322
+shadow_port = 56320
+major_version = 17
+
+[db.seed]
+enabled = false
+
+[api]
+enabled = false
+port = 56321
+
+[studio]
+enabled = false
+port = 56323
+
+[analytics]
+enabled = false
+port = 56327

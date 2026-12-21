@@ -1,0 +1,53 @@
+---
+import { Star } from "lucide-astro";
+import { localize } from "./i18n";
+const { slug, prompt = false } = Astro.props;
+import { notices } from "./privacy";
+const { base, lang, t: { ratings: labels } } = localize(Astro.url.pathname);
+const privacy = notices[lang];
+---
+
+<div class:list={["rating", { prompt }]} data-rating={slug} data-removed={privacy.removed} data-failed={privacy.failed} data-labels={JSON.stringify(labels)} hidden>
+  {prompt && <h3>{labels.prompt}</h3>}
+  <div class="rating-row">
+    <div role="group" aria-label={labels.rate}>
+      {[1,2,3,4,5].map(n => (
+        <button type="button" value={n} aria-label={labels.rate + " · " + n + "/5"} aria-pressed="false">
+          <Star size={prompt ? 27 : 21} aria-hidden="true" />
+        </button>
+      ))}
+    </div>
+    <span data-summary></span>
+  </div>
+  <div data-confirm hidden>
+    <strong></strong> {privacy.rating} <a href={base + "/privacy/"}>{privacy.title}</a>
+    <div class="rating-row">
+      <button type="button" data-accept>{privacy.accept}</button>
+      <button type="button" data-cancel>{privacy.cancel}</button>
+    </div>
+  </div>
+  <span role="status"></span>
+  <button type="button" data-remove hidden>{privacy.removeVote}</button>
+</div>
+
+<style>
+  .rating { margin: -8px 0 12px; font-size: 15px; }
+  .prompt { margin: 2rem 0 0; border-top: 1px solid var(--line); padding-top: 1rem; }
+  .rating-row, [role=group] { display: flex; align-items: center; }
+  .rating-row { flex-wrap: wrap; gap: 0 12px; }
+  [role=group] { margin-left: -5px; }
+  [role=group] button { width: 32px; height: 44px; justify-content: center; color: var(--green); }
+  .prompt [role=group] button { width: 44px; }
+  button:focus-visible { outline: 2px solid var(--green); }
+  button.filled :global(svg) { fill: currentColor; }
+  [role=status] { color: var(--green); }
+  [data-confirm] { max-width: 46ch; padding-block: 10px; }
+  [data-accept], [data-remove], [data-cancel], a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+  [data-accept], [data-cancel], [data-remove] { padding-block: 6px; }
+  @media print { .rating { display: none; } }
+</style>
+
+<script>
+  import { initRatings } from "./ratings";
+  initRatings();
+</script>

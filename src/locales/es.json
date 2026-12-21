@@ -1,5 +1,32 @@
 {
   "ui": {
+    "comments": {
+      "title": "Comentarios",
+      "prompt": "¿Cómo te quedó?",
+      "name": "Nombre público (opcional)",
+      "body": "Comentario",
+      "review": "Los comentarios se publican tras su revisión.",
+      "send": "Enviar comentario",
+      "sent": "¡Gracias! Tu comentario está pendiente de revisión.",
+      "required": "Escribe un comentario.",
+      "error": "No se pudo enviar el comentario. Inténtalo de nuevo.",
+      "limit": "Espera 10 minutos antes de volver a comentar.",
+      "anonymous": "Anónimo",
+      "more": "Comentarios anteriores",
+      "loadError": "No se pudieron cargar los comentarios. Inténtalo de nuevo."
+    },
+    "ratings": {
+      "prompt": "¿Preparaste esta receta?",
+      "rate": "Valora esta receta",
+      "first": "Sé la primera persona en valorar esta receta",
+      "yours": "Tu valoración",
+      "saved": "Valoración guardada",
+      "error": "No se pudo guardar tu valoración. Inténtalo de nuevo.",
+      "limit": "Demasiados votos. Vuelve a intentarlo en 10 minutos.",
+      "storage": "Permite el almacenamiento en tu navegador para votar.",
+      "one": "valoración",
+      "many": "valoraciones"
+    },
     "language": "Idioma",
     "recipes": "Recetas",
     "all": "Todas",
